@@ -6,6 +6,134 @@ Java assignments and practice problems completed as part of the BridgeLabz train
 
 ## Daily Task Update
 
+### Day 51 - 20 Nov 2026
+
+**What I did:**
+* Learned html , css and javascript.
+  
+**What I will do:**
+
+* Prepare for the upcoming review and practice questions
+  
+**Issues Faced:**
+
+* None
+
+--
+
+### Day 50 - 19 Nov 2026
+
+**What I did:**
+* Learned concepts based on html and css.
+  
+**What I will do:**
+
+*  Learn concepts based on js in depth.
+  
+**Issues Faced:**
+
+* None
+
+--
+
+
+
+### Day 49 - 18 Nov 2026
+
+**What I did:**
+* Learned concepts based on html and css.
+  
+**What I will do:**
+
+* Learn concepts based on html , css and js in depth.
+  
+**Issues Faced:**
+
+* None
+
+--
+
+
+### Day 48 - 17 Nov 2026
+
+**What I did:**
+* Learned concepts based on html and css.
+  
+**What I will do:**
+
+* Learn concepts based on html , css and js in depth.
+  
+**Issues Faced:**
+
+* None
+
+--
+
+
+### Day 47 - 16 Nov 2026
+
+**What I did:**
+* Worked on projects & started learning frontend
+  
+**What I will do:**
+
+* Complete pending projects and learn frontend
+  
+**Issues Faced:**
+
+* None
+
+--
+
+
+### Day 46 - 14 Nov 2026
+
+**What I did:**
+* Worked on hospital management, and other projects
+  
+**What I will do:**
+
+* Complete pending projects and start frontend
+  
+**Issues Faced:**
+
+* None
+
+--
+
+
+### Day 45 - 13 Nov 2026
+
+**What I did:**
+* Completed the review on advance springboot.
+* Worked on projects.
+  
+**What I will do:**
+
+* Complete the projects assigned.
+  
+**Issues Faced:**
+
+* None
+
+--
+
+
+### Day 44 - 12 Nov 2026
+
+**What I did:**
+* Spring AOP and Spring JPA
+  
+**What I will do:**
+
+* Complete remaining topics and projects
+  
+**Issues Faced:**
+
+* None
+
+--
+
 
 ### Day 43 - 11 Nov 2026
 
