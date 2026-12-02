@@ -8,60 +8,61 @@ Here, users communicate through a ChatRoom instead of
 directly managing communication with each other.
 */
 
-// Mediator interface defines the communication method
-interface ChatMediator {
-    void sendMessage(String message, User sender);
-}
+public class MediatorPattern {
 
-// Colleague class represents a chat user
-class User {
-    private String name;
-    private ChatMediator mediator;
-
-    public User(String name, ChatMediator mediator) {
-        this.name = name;
-        this.mediator = mediator;
+    // Mediator interface defines the communication method
+    interface ChatMediator {
+        void sendMessage(String message, User sender);
     }
 
-    // Send a message through the mediator
-    public void send(String message) {
-        System.out.println(name + " sends: " + message);
-        mediator.sendMessage(message, this);
+    // Colleague class represents a chat user
+    static class User {
+        private String name;
+        private ChatMediator mediator;
+
+        public User(String name, ChatMediator mediator) {
+            this.name = name;
+            this.mediator = mediator;
+        }
+
+        // Send a message through the mediator
+        public void send(String message) {
+            System.out.println(name + " sends: " + message);
+            mediator.sendMessage(message, this);
+        }
+
+        // Receive a message from another user
+        public void receive(String message, String senderName) {
+            System.out.println(
+                    name + " received from " + senderName + ": " + message
+            );
+        }
+
+        public String getName() {
+            return name;
+        }
     }
 
-    // Receive a message from another user
-    public void receive(String message, String senderName) {
-        System.out.println(
-                name + " received from " + senderName + ": " + message
-        );
-    }
+    // Concrete mediator manages communication among users
+    static class ChatRoom implements ChatMediator {
+        private java.util.List<User> users = new java.util.ArrayList<>();
 
-    public String getName() {
-        return name;
-    }
-}
+        // Register a user in the chat room
+        public void addUser(User user) {
+            users.add(user);
+        }
 
-// Concrete mediator manages communication among users
-class ChatRoom implements ChatMediator {
-    private java.util.List<User> users = new java.util.ArrayList<>();
-
-    // Register a user in the chat room
-    public void addUser(User user) {
-        users.add(user);
-    }
-
-    @Override
-    public void sendMessage(String message, User sender) {
-        // Deliver the message to everyone except the sender
-        for (User user : users) {
-            if (user != sender) {
-                user.receive(message, sender.getName());
+        @Override
+        public void sendMessage(String message, User sender) {
+            // Deliver the message to everyone except the sender
+            for (User user : users) {
+                if (user != sender) {
+                    user.receive(message, sender.getName());
+                }
             }
         }
     }
-}
 
-public class MediatorPattern {
     public static void main(String[] args) {
         // Create the central mediator
         ChatRoom chatRoom = new ChatRoom();

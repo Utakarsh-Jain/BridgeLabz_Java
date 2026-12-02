@@ -7,41 +7,45 @@ Prototype Pattern creates a new object by copying an existing object.
 In Java, the Cloneable interface and clone() method can be used.
 */
 
-// Implement Cloneable to indicate that Employee objects can be cloned
-class Employee implements Cloneable {
+public class PrototypePattern {
 
-    private int id;
-    private String name;
-    private String department;
+    // Implement Cloneable to indicate that Employee objects can be cloned
+    static class Employee implements Cloneable {
 
-    // Initialize employee details
-    public Employee(int id, String name, String department) {
-        this.id = id;
-        this.name = name;
-        this.department = department;
-    }
+        private int id;
+        private String name;
+        private String department;
 
-    // Create a copy of the current Employee object
-    @Override
-    public Employee clone() {
-        try {
+        // Initialize employee details
+        public Employee(int id, String name, String department) {
+            this.id = id;
+            this.name = name;
+            this.department = department;
+        }
+
+        // Create a copy of the current Employee object
+        @Override
+        protected Object clone() throws CloneNotSupportedException {
             // Perform a shallow copy of this object
-            return (Employee) super.clone();
-        } catch (CloneNotSupportedException e) {
-            // Convert the checked exception into a runtime exception
-            throw new RuntimeException("Cloning failed", e);
+            return super.clone();
+        }
+
+        // Display employee information
+        public void display() {
+            System.out.println("ID: " + id);
+            System.out.println("Name: " + name);
+            System.out.println("Department: " + department);
+        }
+
+        public Employee copy() {
+            try {
+                return (Employee) clone();
+            } catch (CloneNotSupportedException e) {
+                throw new RuntimeException("Cloning failed", e);
+            }
         }
     }
 
-    // Display employee information
-    public void display() {
-        System.out.println("ID: " + id);
-        System.out.println("Name: " + name);
-        System.out.println("Department: " + department);
-    }
-}
-
-public class PrototypePattern {
     public static void main(String[] args) {
 
         // Create the original employee object
@@ -50,7 +54,7 @@ public class PrototypePattern {
         );
 
         // Clone the original object to create a separate object
-        Employee copy = original.clone();
+        Employee copy = original.copy();
 
         System.out.println("Original Employee:");
         original.display();
