@@ -12,6 +12,7 @@ Author : <Utakarsh Jain>
 */
 
 class LargestOfThree {
+    // Checks whether the first, second, or third number is the largest.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter number1:");
@@ -20,6 +21,7 @@ class LargestOfThree {
         int number2 = sc.nextInt();
         System.out.print("Enter number3:");
         int number3 = sc.nextInt();
+        // A number is the largest when it is at least as large as both of the others.
         boolean firstLargest = number1 >= number2 && number1 >= number3;
         boolean secondLargest = number2 >= number1 && number2 >= number3;
         boolean thirdLargest = number3 >= number1 && number3 >= number2;

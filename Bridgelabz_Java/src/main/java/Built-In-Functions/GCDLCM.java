@@ -6,6 +6,7 @@ GCD and LCM Calculator:
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Use the Euclidean algorithm to find the GCD, then derive the LCM from the product divided by that GCD.
 
 */
 

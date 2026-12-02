@@ -11,11 +11,13 @@ Most Frequent Character: 's'
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: For each character count its occurrences with a nested loop, then track the highest count seen.
 
 */
 
 import java.util.*;
 public class MostFrequentCharacter {
+    // Reads a string and delegates finding the most frequent character.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a string:");
@@ -24,6 +26,7 @@ public class MostFrequentCharacter {
         obj.findMostFrequentCharacter(str);
         sc.close();
     }
+    // Counts occurrences of each character and prints the one with the highest count.
     public void findMostFrequentCharacter(String str) {
         char mostFrequentChar = ' ';
         int maxCount = 0;

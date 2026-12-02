@@ -6,6 +6,7 @@
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Read the term count and print the sequence by repeatedly computing the next term as the sum of the previous two.
 
 */
 
@@ -19,6 +20,7 @@ public class Fibonacci {
         obj.generateFibonacci(n);
         sc.close();
     }
+    // Prints the first n terms of the Fibonacci sequence.
     public void generateFibonacci(int n) {
         int a = 0, b = 1, nextTerm;
         System.out.print("Fibonacci sequence: ");

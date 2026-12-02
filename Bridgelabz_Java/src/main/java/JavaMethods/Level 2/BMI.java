@@ -7,6 +7,7 @@ Create a Method to find the BMI of every person and populate the array. Use the 
 Create a Method to determine the BMI status using the logic shown in the figure below. and return the array of all the persons BMI Status. 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Read weight and height for 10 people, compute each BMI, then print each person's weight, height, BMI and status.
 */
 
 import java.util.Scanner;

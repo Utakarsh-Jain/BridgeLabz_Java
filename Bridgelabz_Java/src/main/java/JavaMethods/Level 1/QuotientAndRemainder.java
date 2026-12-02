@@ -10,6 +10,7 @@ public static int[] findRemainderAndQuotient(int number, int divisor)
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Use / for the quotient and % for the remainder, returning both values in an int array.
 */
 import java.util.Scanner;
 class QuotientAndRemainder {

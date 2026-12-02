@@ -11,9 +11,11 @@ Write a method to find the sum of square of the factors using Math.pow() method
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Count the factors first to size the array, fill it, then compute their sum, product and sum of squares.
 */
 import java.util.Scanner;
 class FactorsOfNumber {
+    // Returns all factors of the given number in an array.
     public static int[] findFactors(int number) {
         int count = 0;
         for (int i = 1; i <= number; i++) { //finding the number of factors
@@ -31,6 +33,7 @@ class FactorsOfNumber {
         }
         return factors;
     }
+    // Returns the sum of the factors.
     public int findSum(int factors[]) {
         int sum = 0;
         for (int factor : factors) { //calculating the sum
@@ -38,6 +41,7 @@ class FactorsOfNumber {
         }
         return sum;
     }
+    // Returns the product of the factors.
     public long findProduct(int factors[]) {
         long product = 1;
         for (int factor : factors) { //calculating the product
@@ -46,6 +50,7 @@ class FactorsOfNumber {
         return product;
     }
 
+    // Returns the sum of the squares of the factors.
     public double findSumOfSquares(int factors[]) {
         double sum = 0;
         for (int factor : factors) { //calculating the sum of square
@@ -57,6 +62,7 @@ class FactorsOfNumber {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number: ");
         int number = sc.nextInt();
+        // Reads a number, then prints its factors and their statistics.
         FactorsOfNumber obj = new FactorsOfNumber();
         int factors[] = findFactors(number);
         System.out.print("Factors: ");

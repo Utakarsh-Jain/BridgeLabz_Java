@@ -11,9 +11,11 @@ Write the method to find the tallest height of the players on the football team
 Finally display the results
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Fill an 11-element array with random heights, then use helper methods to compute the sum, mean, shortest and tallest values.
 */
 class MeanHeight {
 
+    // Returns the sum of all heights
     public int findSum(int heights[]) { 
         int sum = 0;
         for (int height : heights) {
@@ -21,10 +23,12 @@ class MeanHeight {
         }
         return sum; // Returning the sum of heights
     }
+    // Returns the mean height using sum divided by the number of players
     public double findMean(int heights[]) {
         int sum = findSum(heights); //Calculating the sum of heights
         return (double) sum / heights.length; //Calculating the mean height
     }
+    // Returns the smallest height in the array
     public int findShortest(int heights[]) {
         int shortest = heights[0]; //Initializing the shortest height
         for (int height : heights) { //Iterating through the heights
@@ -34,6 +38,7 @@ class MeanHeight {
         }
         return shortest; // Returning the shortest height
     }
+    // Returns the largest height in the array
     public int findTallest(int heights[]) {
         int tallest = heights[0]; //Initializing the tallest height
         for (int height : heights) {

@@ -22,10 +22,10 @@ public class FactorsOfNumber {
         int index = 0; 
         for (int i = 1; i <= number; i++) { // Loop to find the factors of the number
             if (number % i == 0) { // Checking if the number is a factor
-                if (index == maxFactor) {
+                if (index == maxFactor) { // Grow the array by doubling its size when it is full
                     maxFactor = maxFactor * 2;
                     int temp[] = new int[maxFactor];
-                    for (int j = 0; j < factors.length; j++) {
+                    for (int j = 0; j < factors.length; j++) { // Copy existing factors into the larger array
                         temp[j] = factors[j];
                     }
                     factors = temp;

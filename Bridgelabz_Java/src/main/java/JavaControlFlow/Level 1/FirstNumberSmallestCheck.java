@@ -9,6 +9,7 @@ O/P => Is the first number the smallest? ____
 */
 
 public class FirstNumberSmallestCheck{
+    // Checks whether the first of three numbers is the smallest.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter first number:");
@@ -17,6 +18,7 @@ public class FirstNumberSmallestCheck{
         int number2 = sc.nextInt();
         System.out.print("Enter third number:");
         int number3 = sc.nextInt();
+        // The first number is smallest if it is <= both of the other numbers.
         if(number1 <= number2 && number1 <= number3){
             System.out.println("The first number " + number1 + " is the smallest");
         }else{

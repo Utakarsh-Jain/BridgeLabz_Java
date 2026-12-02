@@ -5,11 +5,13 @@ sentence:
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Scan the sentence, match the target word at each position, and skip its characters when replacing.
 
 */
 
 import java.util.*;
 public class ReplaceWord {
+    // Reads the sentence and words, then delegates replacement.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a sentence:");
@@ -22,6 +24,7 @@ public class ReplaceWord {
         obj.replaceWord(sentence, wordToReplace, wordToReplaceWith);
         sc.close();
     }
+    // Reconstructs the sentence, substituting every occurrence of the target word.
     public void replaceWord(String sentence, String wordToReplace, String wordToReplaceWith) {
         String result = "";
         for (int i = 0; i < sentence.length(); i++) { //looping through the sentence

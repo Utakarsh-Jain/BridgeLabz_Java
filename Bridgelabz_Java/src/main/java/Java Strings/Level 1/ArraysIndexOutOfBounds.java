@@ -9,14 +9,17 @@ From the main Firstly call the method to generate the Exception then call the me
 
 Name : Utakarsh Jain
 Date : 25-09-2026
+Approach: Access an array index equal to its length, first uncaught to generate the exception, then inside try-catch to handle it.
 
 */
 import java.util.Scanner;
 class ArrayIndexExceptionDemo {
+    // Accesses names[names.length] to trigger ArrayIndexOutOfBoundsException.
     public static void generateException(String names[]) {
         int index = names.length;
         System.out.println(names[index]); // Accessing index larger than the length of the array
     }
+    // Repeats the out-of-range access inside try-catch and handles the exception.
     public static void handleException(String names[]) {
         int index = names.length;
         try {
@@ -27,6 +30,7 @@ class ArrayIndexExceptionDemo {
             System.out.println("RuntimeException handled: " + exception.getMessage()); // Catching the RuntimeException
         }
     }
+    // Reads three names, triggers the exception, then demonstrates handling it.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         String names[] = new String[3]; // Creating an array of strings

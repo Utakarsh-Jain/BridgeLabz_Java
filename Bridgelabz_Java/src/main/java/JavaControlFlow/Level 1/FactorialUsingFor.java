@@ -12,12 +12,14 @@ Print the factorial at the end.
 * Date : 21-09-2026
 */
 class FactorialUsingFor {
+    // Computes and prints the factorial of a positive integer using a for loop.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a positive integer: ");
         int number = sc.nextInt();
         if (number > 0) {
             long factorial = 1;
+            // Multiply all integers from 1 through number.
             for (int counter = 1; counter <= number; counter++) {
                 factorial = factorial * counter;
             }

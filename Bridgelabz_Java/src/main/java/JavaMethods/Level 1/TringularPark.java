@@ -8,6 +8,7 @@ Write a Method to compute the number of rounds user needs to do to complete 5km 
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Compute the triangle perimeter, then divide the 5000 m target by the perimeter to get the number of rounds.
 */
 import java.util.Scanner;
 class TringularPark
@@ -19,6 +20,7 @@ class TringularPark
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
+        // Reads the three sides and prints how many rounds complete a 5 km run.
         System.out.print("Enter side 1:");
         double side1 = sc.nextDouble(); //taking the value of side 1 from user
         System.out.print("Enter side 2:");

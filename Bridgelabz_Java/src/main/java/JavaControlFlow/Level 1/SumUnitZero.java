@@ -11,11 +11,13 @@ Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class SumUntilZero {
+    // Sums numbers until the user enters 0.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         double total = 0.0;
         System.out.print("Enter a number: ");
         double number = sc.nextDouble();
+        // Keep adding non-zero inputs; the loop exits when 0 is entered.
         while (number != 0) {
             total = total + number;
             System.out.print("Enter another number: ");

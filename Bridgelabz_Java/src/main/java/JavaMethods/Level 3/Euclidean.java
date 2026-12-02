@@ -13,6 +13,7 @@ b = y1 - m*x1
 Finally, return an array having slope m and y-intercept b 
 Name: <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Compute distance with Math.pow/Math.sqrt, and derive the line's slope and y-intercept from the two input points.
 
 */
 import java.util.*;

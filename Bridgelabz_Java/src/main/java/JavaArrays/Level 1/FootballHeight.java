@@ -19,10 +19,10 @@ public class FootballHeight {
             System.out.print("Enter height of player " + (i + 1) + ": "); 
             heights[i] = sc.nextDouble(); // Taking the user input
         }
-        for (int i = 0; i < heights.length; i++) {
+        for (int i = 0; i < heights.length; i++) { // Accumulate the heights to get the total
             sum += heights[i];
         }
-        double mean = sum / 11;
+        double mean = sum / 11; // Mean = total height / number of players
         System.out.println("Mean height of the football team = " + mean);
         sc.close();
     }

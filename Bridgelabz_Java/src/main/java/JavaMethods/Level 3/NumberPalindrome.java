@@ -10,6 +10,7 @@ Method to Check if a number is a duck number using the digits array. A duck numb
 
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Extract the digits into an array, reverse and compare it with the original to test for a palindrome, and scan for any non-zero digit to test for a duck number.
 */
 import java.util.Arrays;
 import java.util.Scanner;

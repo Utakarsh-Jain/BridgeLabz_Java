@@ -11,6 +11,7 @@ Method to convert liters to gallons and return the value. Use following code to 
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Apply the given temperature, weight and volume conversion formulas inside separate static methods.
 */
 
 import java.util.Scanner;

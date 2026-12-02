@@ -15,11 +15,13 @@ Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class NaturalNumberSum {
+    // Computes the sum of the first n natural numbers using the formula n * (n + 1) / 2.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
         int number = sc.nextInt();
         if (number > 0) {
+            // Formula for the sum of the first n natural numbers.
             int sum = number * (number + 1) / 2;
             System.out.println("The sum of " + number + " natural numbers is " + sum);
         } else {

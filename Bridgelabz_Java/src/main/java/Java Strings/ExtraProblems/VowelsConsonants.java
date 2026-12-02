@@ -5,9 +5,11 @@ Problem:
 Write a Java program to count the number of vowels and consonants in a given string.
 Name: Utakarsh Jain
 Date: 28/09/2026
+Approach: Iterate over each character, count vowels by membership check and consonants by letter-range check.
 */
 import java.util.*;
 public class VowelsConsonants {
+    // Reads a string and prints the number of vowels and consonants.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a string:"); //taking the input from user

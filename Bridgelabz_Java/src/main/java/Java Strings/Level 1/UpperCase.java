@@ -6,6 +6,7 @@ Take user input using the  Scanner nextLine() method to take the complete text i
 Write a method using the String built-in charAt() method to convert each character if it is lowercase to the Upper Case. Use the logic ASCII value of 'a' is 97 and 'A' is 65 so the difference is 32, similarly ASCII value of 'b' is 98 and 'B' is 66 so the difference is 32, and so on
 Write a method to compare two strings using the charAt() method and return a boolean result
 In the main() use the String built-in method toLowerCase() to get the Uppercase Text and compare the two strings using the user-defined method. And finally display the result
+Approach: Uppercase each lowercase letter by subtracting 32 from its ASCII value, then compare with the built-in toUpperCase() output.
 
 */
 
@@ -22,6 +23,7 @@ class UpperCaseComparison {
         }
         return upperCaseText;
     }
+    // Compares two strings character by character and returns true when identical.
     public static boolean compareStrings(String firstText, String secondText) {
         if (firstText.length() != secondText.length()) { //checking if the length of the strings are same
             return false;

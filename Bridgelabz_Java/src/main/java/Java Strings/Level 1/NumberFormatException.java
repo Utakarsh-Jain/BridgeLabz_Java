@@ -9,6 +9,7 @@ Write the Method to demonstrate NumberFormatException. Use Integer.parseInt(text
 From the main Firstly call the method to generate the Exception then call the method to handle the RuntimeException
 Name : Utakarsh Jain
 Date : 25-09-2026
+Approach: Parse non-numeric text with Integer.parseInt() to throw the exception, then handle it with try-catch.
 */
 
 import java.util.Scanner;
@@ -17,6 +18,7 @@ class NumberFormatExceptionDemo {
         int number = Integer.parseInt(text); //Converting string to integer
         System.out.println("Number: " + number); //Printing the number
     }
+    // Attempts Integer.parseInt() inside try-catch and reports the handled exception.
     public static void handleException(String text) {
         try {
             int number = Integer.parseInt(text); //Converting string to integer
@@ -27,6 +29,7 @@ class NumberFormatExceptionDemo {
             System.out.println("RuntimeException handled: " + exception.getMessage()); //Catching the RuntimeException
         }
     }
+    // Reads text, triggers the exception, then demonstrates handling it.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number as text:");

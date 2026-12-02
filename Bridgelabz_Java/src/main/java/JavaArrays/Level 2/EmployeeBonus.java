@@ -31,7 +31,7 @@ public class EmployeeBonus {
             yearsOfService[i] = sc.nextDouble();
             if (salary[i] <= 0 || yearsOfService[i] < 0) {
                 System.out.println("Invalid input. Please enter again.");
-                i--;
+                i--; // Decrement index so the same employee's details are requested again
             }
         }
         // Calculate bonus and new salary

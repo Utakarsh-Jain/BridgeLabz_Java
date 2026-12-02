@@ -14,6 +14,7 @@ Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class VotingEligibility {
+    // Reads an age and reports whether the person is eligible to vote (18+).
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter age:");

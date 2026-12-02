@@ -7,10 +7,12 @@ Take user input for the age and height of the 3 friends and store it in a variab
 Find the smallest of the 3 ages to find the youngest friend and display it
 Find the largest of the 3 heights to find the tallest friend and display it
 
-* Author : <Utakarsh Jain>
+Approach: Read three friends' ages and heights, then compare them to find the minimum age and maximum height.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class FriendComparison {
+    // Reads three friends' ages and heights and prints the youngest and tallest.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter Amar's age:");
@@ -26,6 +28,7 @@ class FriendComparison {
         System.out.print("Enter Anthony's height in cm:");
         double anthonyheight = sc.nextDouble();
         String youngestfriend;
+        // Ties resolve to the first friend because equality is included.
         if (amarage <= akbarage && amarage <= anthonyage) {
             youngestfriend = "Amar";
         } else if (akbarage <= amarage && akbarage <= anthonyage) {

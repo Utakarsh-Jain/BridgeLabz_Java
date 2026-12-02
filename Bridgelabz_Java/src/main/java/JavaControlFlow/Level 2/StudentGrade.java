@@ -2,10 +2,12 @@ import java.util.Scanner;
 /*
 Write a program to input marks and 3 subjects physics, chemistry and maths. Compute the percentage and then calculate the grade as per the following guidelines 
 
-* Author : <Utakarsh Jain>
+Approach: Read three subject marks, compute their average, and map that average to a grade and remarks.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class StudentGrade {
+    // Reads three subject marks and prints the average, grade, and remarks.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter Physics marks:");
@@ -18,6 +20,7 @@ class StudentGrade {
         double averageMarks = totalMarks / 3;
         String grade;
         String remarks;
+        // Map the average to a grade band, checking from highest to lowest.
         if (averageMarks >= 90) {
             grade = "A";
             remarks = "Excellent";

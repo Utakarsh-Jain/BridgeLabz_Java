@@ -16,6 +16,7 @@ Date: 26/09/2026
 
 import java.util.Scanner;
 public class Anagrams {
+    // Checks whether two texts contain the same characters with equal counts
     public static boolean areAnagrams(String s1, String s2) {
         if (s1.length() != s2.length()) { //checking if the length of both the strings are same or not
             return false;

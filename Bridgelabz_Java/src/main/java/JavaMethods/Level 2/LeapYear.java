@@ -7,6 +7,7 @@ Also Leap year is divisible by 4 and not divisible by 100 or divisible by 400
 Write a method to check for Leap Year using the conditions a and b
 Author : <Utakarsh Jain>
 * Date : 23-09-202
+Approach: Reject years before 1582, then apply the divisibility rules for leap years.
 */
 
 import java.util.Scanner;

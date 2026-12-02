@@ -22,11 +22,11 @@ public class DynamicLargestSecondLargest {
         int maxDigit = 10;
         int digits[] = new int[maxDigit];
         int index = 0;
-        while (number != 0) {
-            if (index == maxDigit) {
+        while (number != 0) { // Extract digits one by one from the least significant end
+            if (index == maxDigit) { // Grow the array by 10 when it becomes full
                 maxDigit += 10;
                 int[] temp = new int[maxDigit];
-                for (int i = 0; i < digits.length; i++) {
+                for (int i = 0; i < digits.length; i++) { // Copy existing digits into the larger array
                     temp[i] = digits[i];
                 }
                 digits = temp;
@@ -42,7 +42,7 @@ public class DynamicLargestSecondLargest {
             if (digits[i] > largest) {
                 secondLargest = largest;
                 largest = digits[i];
-            } else if (digits[i] > secondLargest && digits[i] != largest) {
+            } else if (digits[i] > secondLargest && digits[i] != largest) { // Track the runner-up, ignoring duplicates of the largest
                 secondLargest = digits[i];
             }
         }

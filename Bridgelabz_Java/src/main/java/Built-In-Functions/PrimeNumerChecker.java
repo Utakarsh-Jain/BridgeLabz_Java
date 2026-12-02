@@ -6,6 +6,7 @@ Prime Number Checker:
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Reject numbers less than or equal to one, then test possible divisors only up to the square root of the number.
 */
 
 import java.util.Scanner;
@@ -18,6 +19,7 @@ public class PrimeNumerChecker {
         obj.checkPrime(num);
         sc.close();
     }
+    // Determines whether the given number is prime and prints the result.
     public void checkPrime(int num) {
         boolean isPrime = true; //Checking if the number is prime
         if (num <= 1) { //Checking if the number is less than or equal to 1

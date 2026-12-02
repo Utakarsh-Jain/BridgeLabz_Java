@@ -8,6 +8,7 @@ Write a Method to calculate the new salary and bonus based on the logic defined 
 Write a Method to Calculate the sum of the Old Salary, the Sum of the New Salary, and the Total Bonus Amount and display it in a Tabular Format
 Name: <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Generate random salaries and service years, apply the 5%/2% bonus rule, then total and display the old salary, bonus and new salary.
 
 */
 import java.util.*;
@@ -20,6 +21,7 @@ class EmployeeBonus {
         }
         return salaryAndService;
     }
+    // Applies 5% bonus for service above 5 years, otherwise 2%, and stores the new salary and bonus
     public static int[][] calculateBonus(int salaryAndService[][]) {
         int newSalaryAndBonus[][] = new int[10][2]; // 2D array to store new salary and bonus amount
         for (int i = 0; i < 10; i++) {
@@ -33,6 +35,7 @@ class EmployeeBonus {
         }
         return newSalaryAndBonus;
     }
+    // Totals old salary, new salary and bonus, then prints the tabular report
     public static void calculateSum(int salaryAndService[][], int newSalaryAndBonus[][]) {
         int totalOldSalary = 0;
         int totalNewSalary = 0;

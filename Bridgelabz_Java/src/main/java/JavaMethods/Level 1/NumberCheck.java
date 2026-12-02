@@ -5,6 +5,7 @@ Hint => Get integer input from the user. Write a Method to return -1 for negativ
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Compare the number with zero and return 1 for positive, -1 for negative and 0 for zero.
 */
 
 import java.util.Scanner;

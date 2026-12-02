@@ -8,6 +8,7 @@ Write a method to compare two string arrays and return a boolean result
 In the main() call the user-defined method and the String built-in ​​toCharArray() method, compare the 2 arrays, and finally display the result
 Name: <Utakarsh Jain>
 * Date : 25-09-2026
+Approach: Copy characters manually into a char array and compare it element by element with toCharArray().
 
 */
 
@@ -29,6 +30,7 @@ class CharacterArrayComparison {
         }
         return true;
     }
+    // Reads text and compares the manual char array with the built-in toCharArray() result.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text:");

@@ -7,6 +7,7 @@ Inside the method firstly validate the age for a negative number, if a negative 
 In the main function define an array of 10 integer elements, loop through the array by take user input for the student's age, call canStudentVote() and display the result
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Reject negative ages, then return true only when the age is 18 or above, repeating for 10 students.
 */
 
 import java.util.Scanner;
@@ -19,6 +20,7 @@ public class StudentVoteChecker {
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
+        // Reads the age of each of the 10 students and reports whether they can vote.
         int studentAges[] = new int[10];
         StudentVoteChecker obj = new StudentVoteChecker();
         for (int i = 0; i < studentAges.length; i++) {

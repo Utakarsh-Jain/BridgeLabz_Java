@@ -6,6 +6,7 @@
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Read two numbers and an operator, then use a calculate function to select and return the matching arithmetic result.
 
 */
 

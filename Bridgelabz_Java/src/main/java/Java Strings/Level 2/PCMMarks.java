@@ -12,6 +12,7 @@ Date : 26-09-2026
 */
 
 class StudentScorecard {
+    // Generates random 2-digit PCM scores for each student
     public static int[][] generateScores(int numberOfStudents) {
         int scores[][] = new int[numberOfStudents][3];
         for (int i = 0; i < numberOfStudents; i++) { //Generate random 2-digit scores for Physics, Chemistry and Math (PCM) for the students and return the scores. This method returns a 2D array with PCM scores for all students
@@ -20,6 +21,7 @@ class StudentScorecard {
             scores[i][2] = (int) (Math.random() * 90) + 10;        }
         return scores;
         }
+    // Computes total, average, and percentage for each student
     public static double[][] calculateResults(int[][] scores) {
         double results[][] = new double[scores.length][3];
         for (int i = 0; i < scores.length; i++) { //Write a Method to calculate the total, average, and percentages for each student and return a 2D array with the corresponding values. Please ensure to round off the values to 2 Digits using Math.round() method
@@ -34,6 +36,7 @@ class StudentScorecard {
         }
         return results;
     }
+    // Maps a percentage to its letter grade
     public static String calculateGrade(double percentage) { //Write a Method to calculate the grade based on the percentage as shown in the ref table and return a 2D array of students' grade
         if (percentage >= 90) {
             return "A+";
@@ -51,6 +54,7 @@ class StudentScorecard {
             return "F";
         }
     }
+    // Builds a grade table from each student's percentage
     public static String[][] createGradeTable(double[][] results) {
         String grades[][] = new String[results.length][1];
         for (int i = 0; i < results.length; i++) {
@@ -58,6 +62,7 @@ class StudentScorecard {
         }
         return grades;
     }
+    // Prints scores, results, and grades in a tabular scorecard
     public static void displayScorecard(int scores[][],double results[][],String grades[][]) {
         //finally write a Method to display the scorecard of all students with their scores, total, average, percentage, and grade in a tabular format.
         System.out.println("Student\tPhysics\tChemistry\tMaths\tTotal\tAverage\tPercentage\tGrade");

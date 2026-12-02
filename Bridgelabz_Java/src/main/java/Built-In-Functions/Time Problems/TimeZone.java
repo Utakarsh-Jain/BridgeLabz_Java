@@ -10,6 +10,7 @@ Hint: Use ZonedDateTime and ZoneId to work with different time zones.
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Use ZonedDateTime.now() with three ZoneId values to display the current time in each zone.
 
 */
 
@@ -19,6 +20,7 @@ public class TimeZone {
         TimeZone obj = new TimeZone();
         obj.displayTime();
     }
+    // Prints the current time in GMT, IST, and PST.
     public void displayTime() {
         ZonedDateTime gmt = ZonedDateTime.now(ZoneId.of("GMT")); //Getting the current time in GMT
         ZonedDateTime ist = ZonedDateTime.now(ZoneId.of("Asia/Kolkata")); //Getting the current time in IST

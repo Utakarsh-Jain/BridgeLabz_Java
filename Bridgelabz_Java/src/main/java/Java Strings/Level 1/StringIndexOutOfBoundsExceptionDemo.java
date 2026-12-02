@@ -8,14 +8,17 @@ Write the Method to demonstrate StringIndexOutOfBoundsException. Access the inde
 From the main Firstly call the method to generate the Exception then call the method to handle the RuntimeException
 Name: <Utakarsh Jain>
 * Date : 25-09-2026
+Approach: Call charAt() beyond the string length once to throw the exception, then repeat inside try-catch to handle it.
 
 */ 
 
 public class StringIndexOutOfBoundsExceptionDemo {
+    // Accesses charAt(5) on "hello" to trigger StringIndexOutOfBoundsException.
     public static void generateException() {
         String text = "hello"; //Creating a string
         System.out.println(text.charAt(5)); //Accessing index beyond the length of the string
     }
+    // Repeats the out-of-range access inside try-catch and handles the exception.
     public static void handleException() {
         String text = "hello"; //Creating a string
         try {
@@ -24,6 +27,7 @@ public class StringIndexOutOfBoundsExceptionDemo {
             System.out.println("StringIndexOutOfBoundsException handled."); //Printing the exception
         }
     }
+    // Calls the generator first, then the handler.
     public static void main(String args[]) {
         generateException();
         handleException();

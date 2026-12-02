@@ -12,6 +12,7 @@ Print the factorial at the end.
 * Date : 21-09-2026
 */
 class FactorialUsingWhile {
+    // Computes and prints the factorial of a positive integer using a while loop.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a positive integer: ");
@@ -19,6 +20,7 @@ class FactorialUsingWhile {
         if (number > 0) {
             long factorial = 1;
             int counter = 1;
+            // Accumulate 1 * 2 * ... * number.
             while (counter <= number) {
                 factorial = factorial * counter;
                 counter++;

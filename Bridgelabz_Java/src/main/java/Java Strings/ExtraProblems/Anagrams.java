@@ -7,11 +7,13 @@ order).
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Sort the characters of both strings and compare the resulting strings for equality.
 
 */
 
 import java.util.*;
 public class Anagrams {
+    // Reads two strings and delegates the anagram check.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the first string: ");
@@ -22,6 +24,7 @@ public class Anagrams {
         obj.checkAnagrams(str1, str2);
         sc.close();
     }
+    // Sorts both strings and prints whether they are anagrams.
     public void checkAnagrams(String str1, String str2) {
         String sortedStr1 = sortString(str1); //sorting the first string
         String sortedStr2 = sortString(str2); //sorting the second string

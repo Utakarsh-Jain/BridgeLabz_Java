@@ -9,6 +9,7 @@ slope AC = (y3 - y1)/(x3 - x1) Points are collinear if
 slope AB = slope BC = slope Ac
 The method to find the three points is collinear using the area of the triangle formula. The Three points are collinear if the area of the triangle formed by three points is 0. The area of a triangle is 
 area = 0.5 * (x1 * (y2 - y3) + x2 * (y3 - y1) + x3 * (y1 - y2))
+* Approach: Compare cross-multiplied slopes and separately check whether the triangle area is zero; report the result for both methods.
 
 */
 import java.util.*;

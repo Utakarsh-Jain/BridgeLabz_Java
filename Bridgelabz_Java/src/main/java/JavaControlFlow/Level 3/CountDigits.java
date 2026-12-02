@@ -10,16 +10,19 @@ Remove the last digit from number in each iteration
 Increase count by 1 in each iteration.
 Finally display the count to show the number of digits
 
-* Author : <Utakarsh Jain>
+Approach: Read an integer and count its digits by repeatedly removing the last digit with division by 10.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class CountDigits {
+    // Reads an integer and prints the number of digits it contains.
     public static void main(String args[]) {
 
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter an integer:");
         int number = sc.nextInt();
         int count = 0;
+        // Zero has one digit; otherwise count digits by removing them one at a time.
         if (number == 0) {
             count = 1;
         } else {

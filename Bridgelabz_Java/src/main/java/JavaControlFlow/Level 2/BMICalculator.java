@@ -7,17 +7,21 @@ Take user input in double for the weight (in kg) of the person and height (in cm
 Use the formula BMI = weight / (height * height). Note unit is kg/m^2. For this convert cm to meter
 Use the table to determine the weight status of the person
 
-Author : <Utakarsh Jain>
+Approach: Read weight and height in centimeters, convert height to meters, and classify the computed BMI.
+ * Author : <Utakarsh Jain>
 Date : 21-09-2026
 */
 class BMICalculator {
+    // Reads weight and height, computes BMI, and prints the weight status.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter weight in kg:");
         double weight = sc.nextDouble();
         System.out.print("Enter height in cm:");
         double heightInCm = sc.nextDouble();
+        // Convert height from centimeters to meters for the BMI formula.
         double heightInMeter = heightInCm / 100;
+        // BMI = weight / height squared, with height in meters.
         double bmi = weight / (heightInMeter * heightInMeter);
         String status;
         if (bmi < 18.5) {

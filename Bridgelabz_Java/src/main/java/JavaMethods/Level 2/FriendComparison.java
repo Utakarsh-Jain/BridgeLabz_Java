@@ -7,6 +7,7 @@ Write a Method to find the youngest of the 3 friends
 Write a Method to find the tallest of the 3 friends
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Store ages and heights in arrays, then scan each array to find the youngest age and tallest height.
 */
 
 import java.util.Scanner;

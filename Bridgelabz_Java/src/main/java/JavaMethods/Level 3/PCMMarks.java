@@ -10,6 +10,7 @@ Finally, write a Method to display the scorecard of all students with their scor
 
 Name: <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Generate random 2-digit PCM scores into a 2D array, compute each student's total, average and percentage, then print a formatted scorecard.
 
 */
 
@@ -39,6 +40,7 @@ class PCMMarks {
         }
         return results;
     }
+    // Prints each student's scores along with total, average and percentage
     public static void displayScorecard(int scores[][], double results[][]) {
         System.out.println("Student\tPhysics\tChemistry\tMaths\tTotal\tAverage\tPercentage");
         for (int i = 0; i < scores.length; i++) {

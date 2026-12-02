@@ -9,6 +9,7 @@ Output “The Simple Interest is ___ for Principal ___, Rate of Interest ___ and
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Read principal, rate and time, then apply (principal * rate * time) / 100 in calculateSimpleInterest.
 */
 import java.util.Scanner;
 class SimpleInterest {

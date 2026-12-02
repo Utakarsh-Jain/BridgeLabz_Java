@@ -13,6 +13,7 @@ Method to find the number is a deficient number. A number is called a deficient 
 Method to Check if a number is a strong number. A number is called a strong number if the sum of the factorial of its digits is equal to the number itself
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Find all factors into an array, derive greatest/sum/product/cube-product from it, and classify the number as perfect, abundant, deficient or strong.
 */
 import java.util.Arrays;
 import java.util.Scanner;

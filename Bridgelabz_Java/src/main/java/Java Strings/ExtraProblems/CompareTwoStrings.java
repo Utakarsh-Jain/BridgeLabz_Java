@@ -13,11 +13,13 @@ Expected Output:
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Compare characters index by index, deriving the order from the first mismatch or the length difference.
 
 */
 
 import java.util.*;
 public class CompareTwoStrings {
+    // Reads two strings and delegates the lexicographical comparison.
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the first string: ");
@@ -28,6 +30,7 @@ public class CompareTwoStrings {
         obj.compareStrings(str1, str2);
         sc.close();
     }
+    // Compares index by index and prints the lexicographical order of the two strings.
     public void compareStrings(String str1, String str2) {
         int result = 0; 
         for (int i = 0; i < str1.length() && i < str2.length(); i++) { //looping through the strings

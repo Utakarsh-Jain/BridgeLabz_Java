@@ -14,15 +14,18 @@ If true, add i to sum.
 Outside the loop Check if sum is greater than number.
 If the sum is greater than the number, print Abundant Number. Otherwise, print Not an Abundant Number.
 
-* Author : <Utakarsh Jain>
+Approach: Read a number, add all proper divisors, and check whether their sum exceeds the number.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class AbundantNumber {
+    // Reads an integer and reports whether it is an abundant number.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
         int number = sc.nextInt();
         int sum = 0;
+        // Add every proper divisor (divisors less than the number).
         for (int i = 1; i < number; i++) {
             if (number % i == 0) {
                 sum = sum + i;

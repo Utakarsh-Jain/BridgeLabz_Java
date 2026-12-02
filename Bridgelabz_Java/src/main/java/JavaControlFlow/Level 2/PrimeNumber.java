@@ -9,10 +9,12 @@ Loop through all the numbers from 2 to the user input number and check if the re
 Use isPrime boolean variable to store the result
 
 
-* Author : <Utakarsh Jain>
+Approach: Treat numbers less than or equal to 1 as non-prime, then test divisibility from 2 up to number - 1.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class PrimeNumber {
+    // Reads an integer and reports whether it is prime.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
@@ -21,6 +23,7 @@ class PrimeNumber {
         if (number <= 1) {
             isPrime = false;
         } else {
+            // Any divisor between 2 and number - 1 means the number is not prime.
             for (int i = 2; i < number; i++) {
                 if (number % i == 0) {
                     isPrime = false;

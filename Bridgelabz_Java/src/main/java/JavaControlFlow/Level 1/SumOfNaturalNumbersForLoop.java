@@ -10,13 +10,16 @@ Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class NaturalNumberSumFor {
+    // Computes the sum of the first n natural numbers with a formula and a for loop, then compares them.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a natural number: ");
         int number = sc.nextInt();
         if (number > 0) {
+            // Closed-form sum of 1 through number: n * (n + 1) / 2.
             int formulaSum = number * (number + 1) / 2;
             int sum = 0;
+            // Accumulate every integer from 1 to number to verify the formula.
             for (int counter = 1; counter <= number; counter++) {
                 sum = sum + counter;
             }

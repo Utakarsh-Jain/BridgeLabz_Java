@@ -12,11 +12,13 @@ Modified String: "Heo Word"
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Iterate through the string and copy only characters that differ from the one being removed.
 
 */
 
 import java.util.*;
 public class RemoveOccurences {
+    // Reads a string and character, then delegates removal.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a string: ");
@@ -27,6 +29,7 @@ public class RemoveOccurences {
         obj.removeOccurences(str, charToRemove);
         sc.close();
     }
+    // Builds and prints the string with the given character removed.
     public void removeOccurences(String str, char charToRemove) {
         String result = "";
         for (int i = 0; i < str.length(); i++) { //looping through the string

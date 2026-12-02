@@ -10,6 +10,7 @@ Hint: Use DateTimeFormatter with custom patterns for date formatting.
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Obtain the current date and format it with three different DateTimeFormatter patterns.
 
 */
 
@@ -20,6 +21,7 @@ public class DateFormatting {
         DateFormatting obj = new DateFormatting();
         obj.displayDate();
     }
+    // Prints the current date in the three required formats.
     public void displayDate() {
         LocalDate date = LocalDate.now(); //Getting the current date
         DateTimeFormatter formatter1 = DateTimeFormatter.ofPattern("dd/MM/yyyy"); //Formatting the date in dd/MM/yyyy format

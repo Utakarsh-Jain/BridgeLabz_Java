@@ -5,10 +5,12 @@ Write a program FizzBuzz, take a number as user input, and if it is a positive i
 Hint => 
 Write the program and use while loop
 
-* Author : <Utakarsh Jain>
+Approach: Read a positive integer and use a while loop to print Fizz, Buzz, or FizzBuzz from 0 through that number.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class FizzBuzzWhile {
+    // Uses a while loop to print FizzBuzz values from 0 through the input.
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a positive integer:");
@@ -16,6 +18,7 @@ class FizzBuzzWhile {
         if (number > 0) {
             int i = 0;
             while (i <= number) {
+                // Check multiples of both first so FizzBuzz takes precedence.
                 if (i % 3 == 0 && i % 5 == 0) {
                     System.out.println("FizzBuzz");
                 }

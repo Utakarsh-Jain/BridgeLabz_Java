@@ -11,10 +11,12 @@ Based on the input value of the op, perform specific operations using the switch
 If op is +, perform addition between first and second; if it is -, perform subtraction and so on.
 If op is neither of those 4 values, print Invalid Operator.
 
-* Author : <Utakarsh Jain>
+Approach: Read two operands and an operator, then use switch-case to perform the matching arithmetic operation.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class Calculator {
+    // Reads two operands and an operator, then prints the selected calculation.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter first number:");
@@ -34,6 +36,7 @@ class Calculator {
                 System.out.println("Result: " + (first * second));
                 break;
             case "/":
+                // Guard against division by zero.
                 if (second != 0) {
                     System.out.println("Result: " + (first / second));
                 } else {

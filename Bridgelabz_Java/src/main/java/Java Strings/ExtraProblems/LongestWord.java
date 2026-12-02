@@ -6,6 +6,7 @@ Write a Java program that takes a sentence as input and returns the longest word
 sentence.
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Split the sentence on spaces, then keep the word with the greatest length while scanning.
 */
 
 import java.util.*;
@@ -18,6 +19,7 @@ public class LongestWord {
         obj.findLongestWord(sentence); // calling the method to find the longest word
         sc.close();
     }
+    // Splits the sentence and prints the word with the maximum length.
     public void findLongestWord(String sentence) {
         String words[] = sentence.split(" "); // splitting the sentence into words
         String longestWord = words[0];

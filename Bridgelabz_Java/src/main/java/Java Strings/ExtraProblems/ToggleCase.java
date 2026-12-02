@@ -6,11 +6,13 @@ Write a Java program to toggle the case of each character in a given string. Con
 uppercase letters to lowercase and vice versa.
 Name: Utakarsh Jain
 Date: 28/09/2026
+Approach: Build a new string, flipping each letter's case using ASCII-based range checks.
 
 */
 
 import java.util.*;
 public class ToggleCase{
+    // Reads a string and calls the case-toggling method.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a string"); 
@@ -19,6 +21,7 @@ public class ToggleCase{
         obj.toggleCase(str);
         sc.close();
     }
+    // Builds and prints the string with each letter's case flipped.
     public void toggleCase(String str) {
         String result = ""; 
         for (int i = 0; i < str.length(); i++) { //looping through the string

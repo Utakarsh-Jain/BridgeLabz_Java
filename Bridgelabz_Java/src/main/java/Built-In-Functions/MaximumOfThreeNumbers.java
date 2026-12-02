@@ -6,6 +6,7 @@ Maximum of Three Numbers:
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Read three numbers through a helper function and keep a running maximum while comparing each remaining number.
 
 */
 
@@ -13,10 +14,12 @@ import java.util.Scanner;
 
 public class MaximumOfThreeNumbers {
 
+    // Reads and returns one integer entered by the user.
     static int getNumber(Scanner sc) {
         System.out.print("Enter a number: "); //Taking the first number from the user
         return sc.nextInt(); //Storing the first number in the variable num1
     }
+    // Returns the largest of the three supplied numbers.
     static int findMax(int a, int b, int c) {
         int max = a; //Storing the first number in the variable max
         if (b > max) { //Checking if the second number is greater than the first number

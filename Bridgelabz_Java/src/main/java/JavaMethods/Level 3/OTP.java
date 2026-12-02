@@ -8,12 +8,15 @@ Write a method to ensure that the OTP numbers generated are unique. If unique re
 
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Generate a random 6-digit OTP, check it against previously stored OTPs, and regenerate until all 10 values are unique.
 */
 import java.util.*;
 class OTP {
+    // Generates a 6-digit OTP in the range 100000-999999
     public static int generateOTP() {
         return (int) (Math.random() * 900000) + 100000;
     }
+    // Checks whether the given OTP has already appeared before currentIndex
     public static boolean isUnique(int[] otpNumbers, int currentIndex, int otp) {
         for (int i = 0; i < currentIndex; i++) {
             if (otpNumbers[i] == otp) {
@@ -26,6 +29,7 @@ class OTP {
         int otpNumbers[] = new int[10];
         for (int i = 0; i < otpNumbers.length; i++) {
             int otp;
+            // Keep regenerating until an OTP not already used is produced
             do {
                 otp = generateOTP();
             } while (!isUnique(otpNumbers, i, otp));

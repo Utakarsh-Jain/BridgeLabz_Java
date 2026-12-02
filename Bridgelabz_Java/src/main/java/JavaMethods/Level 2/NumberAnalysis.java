@@ -10,6 +10,7 @@ If the number is negative, print negative.
 Finally compare the first and last element of the array by calling the method compare() and display if they are equal, greater, or less
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Loop over five numbers to report sign and parity, then compare the first and last elements.
 */
 
 import java.util.Scanner;
@@ -39,6 +40,7 @@ public class NumberAnalysis {
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
+        // Reads five numbers, reports sign and parity, then compares first and last.
         int numbers[] = new int[5];
         NumberAnalysis obj = new NumberAnalysis();
         for (int i = 0; i < numbers.length; i++) {

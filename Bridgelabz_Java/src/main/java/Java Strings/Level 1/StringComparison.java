@@ -8,6 +8,7 @@ Use the String Built-In method to check if the results are the same and display 
 
 Name: <Utakarsh Jain>
 * Date : 25-09-2026
+Approach: Compare characters at each index manually and verify the result against equals().
 
 */
 import java.util.*;
@@ -23,6 +24,7 @@ class StringComparison {
         }
         return true;
     }
+    // Reads two strings and compares the manual and built-in results.
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter first string: ");

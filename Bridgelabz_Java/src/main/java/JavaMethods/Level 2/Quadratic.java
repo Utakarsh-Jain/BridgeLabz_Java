@@ -14,11 +14,14 @@ If delta is negative return empty array or nothing
 Write a Method to find find the roots of a quadratic equation and return the roots
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Compute the discriminant b^2 - 4ac, return the real roots when it is non-negative, and an empty array otherwise.
 */
 
 import java.util.Scanner;
 public class Quadratic {
+    // Returns the real roots of ax^2 + bx + c, or an empty array when none exist.
     public double[] findRoots(double a, double b, double c) {
+        // Discriminant decides how many real roots the equation has.
         double delta = Math.pow(b, 2) - 4 * a * c;
         if (delta >= 0) {
             double[] roots = new double[2];
@@ -31,6 +34,7 @@ public class Quadratic {
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        // Reads a, b and c, then prints the roots found.
         System.out.print("Enter a: ");
         double a = sc.nextDouble();
         System.out.print("Enter b: ");

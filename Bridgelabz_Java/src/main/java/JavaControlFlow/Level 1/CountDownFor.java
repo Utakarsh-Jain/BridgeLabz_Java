@@ -11,10 +11,12 @@ Inside a for loop, print the value of the counter and decrement the counter.
 * Date : 21-09-2026
 */
 class CountDownFor {
+    // Counts down from the input value to 1 using a for loop.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter countdown number:");
         int counter = sc.nextInt();
+        // Start at the input value and decrement down to 1.
         for (int i = counter; i >= 1; i--) {
             System.out.println(i);
         }

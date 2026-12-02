@@ -12,6 +12,7 @@ If the number is zero, print zero.
 * Date : 21-09-2026
 */
 public class NumberCheck {
+    // Reads an integer and reports whether it is positive, negative, or zero.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");

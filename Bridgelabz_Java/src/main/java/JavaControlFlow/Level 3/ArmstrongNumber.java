@@ -10,16 +10,19 @@ Again in while loop find the quotient of the number and assign it to the origina
 Finally check if the number and the sum are the same, if same its an Armstrong number else not. So display accordingly
 
 
-* Author : <Utakarsh Jain>
+Approach: Read a number, add the cube of each digit, and compare the total with the original number.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class ArmstrongNumber {
+    // Reads an integer and reports whether it is an Armstrong number.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
         int number = sc.nextInt();
         int originalNumber = number;
         int sum = 0;
+        // Sum the cube of each digit while removing digits from right to left.
         while (originalNumber != 0) {
             int digit = originalNumber % 10;
             sum = sum + (digit * digit * digit);

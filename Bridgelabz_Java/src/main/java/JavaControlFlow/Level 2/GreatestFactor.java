@@ -8,15 +8,18 @@ Create a for loop that runs from last but one till 1 as in i = number - 1 to i =
 Inside the loop, check if the number is perfectly divisible by i then assign i to greatestFactor variable and break the loop.
 Display the greatestFactor variable outside the loop
 
-* Author : <Utakarsh Jain>
+Approach: Read a number and scan downward from number - 1 to find its first (greatest) proper divisor.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class GreatestFactor {
+    // Prints the greatest factor of a number other than the number itself.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
         int number = sc.nextInt();
         int greatestFactor = 1;
+        // The first divisor found while scanning downward is the greatest proper factor.
         for (int i = number - 1; i >= 1; i--) {
             if (number % i == 0) {
                 greatestFactor = i;

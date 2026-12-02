@@ -14,6 +14,7 @@ Date : 26-09-2026
 
 import java.util.Scanner;
 class RockPaperScissors {
+    // Randomly picks Rock, Paper, or Scissors for the computer
     public static String getComputerChoice() {
         int choice = (int) (Math.random() * 3); // 0 for Rock, 1 for Paper, 2 for Scissors
         if (choice == 0) { // If choice is 0, return Rock
@@ -24,6 +25,7 @@ class RockPaperScissors {
             return "Scissors";
         }
     }
+    // Applies the win rules to decide the winner between player and computer
     public static String findWinner(String playerChoice, String computerChoice) {
         if (playerChoice.equals(computerChoice)) { // If player choice is equal to computer choice, return Draw
             return "Draw";
@@ -33,6 +35,7 @@ class RockPaperScissors {
         }
         return "Computer"; // Otherwise return Computer
     }
+    // Computes wins and win percentages into a 2D array for tabular display
     public static String[][] calculateStatistics(int playerWins, int computerWins, int draws, int totalGames) {
         double playerPercentage = ((double) playerWins / totalGames) * 100; // Calculate player percentage
         double computerPercentage = ((double) computerWins / totalGames) * 100; // Calculate computer percentage
@@ -48,6 +51,7 @@ class RockPaperScissors {
         statistics[2][2] = String.valueOf(((double) draws / totalGames) * 100);
         return statistics;
     }
+    // Prints the statistics table
     public static void displayResults(String statistics[][]) {
         System.out.println("\nResult\tWins\tPercentage");
         for (int i = 0; i < statistics.length; i++) {

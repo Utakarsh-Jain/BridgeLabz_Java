@@ -7,6 +7,7 @@ Hint: Use isBefore(), isAfter(), and isEqual() methods from the LocalDate
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Parse both inputs as LocalDate values and use isBefore/isAfter to classify their order.
 
 */
 
@@ -25,6 +26,7 @@ public class DateComparison {
         obj.compareDates(date1, date2);
         sc.close();
     }
+    // Compares the two dates and reports whether the first is before, after, or the same.
     public void compareDates(LocalDate date1, LocalDate date2) {
         if (date1.isBefore(date2)) { //Checking if the first date is before the second date
             System.out.println(date1 + " is before " + date2);

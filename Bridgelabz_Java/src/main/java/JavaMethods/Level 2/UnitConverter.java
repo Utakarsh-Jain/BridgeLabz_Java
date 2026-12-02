@@ -8,6 +8,7 @@ Method to convert feet to meters and return the value. Use the following code to
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Multiply each input by the matching length conversion factor inside its own static method.
 */
 
 import java.util.Scanner;

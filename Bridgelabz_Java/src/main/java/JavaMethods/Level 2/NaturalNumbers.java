@@ -5,6 +5,7 @@ Take the user input number and check whether it's a Natural number, if not exit
 Write a Method to find the sum of n natural numbers using recursion
 Write a Method to find the sum of n natural numbers using the formulae n*(n+1)/2 
 Compare the two results and print the result
+Approach: Compute the sum both recursively and with n * (n + 1) / 2, then verify the two results match.
 
 */
 

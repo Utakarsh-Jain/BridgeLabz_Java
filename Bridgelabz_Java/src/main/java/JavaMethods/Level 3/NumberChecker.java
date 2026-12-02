@@ -11,6 +11,7 @@ Method to find the the smallest and second smallest elements in the digits array
 
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Extract the digits into an array, then use it to test duck/Armstrong properties and to find the largest/smallest and their runner-ups.
 */
 
 import java.util.Arrays;

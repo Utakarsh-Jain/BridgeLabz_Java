@@ -9,6 +9,7 @@ Method to Check if a number is an automorphic number. An automorphic number is a
 Method to Check if a number is a buzz number. A number is a number that is either divisible by 7 or ends with 7
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Provide static checks for prime, neon, spy, automorphic and buzz numbers, then call each from main to display the results.
 */
 import java.util.Scanner;
 class NumberTypeChecker {

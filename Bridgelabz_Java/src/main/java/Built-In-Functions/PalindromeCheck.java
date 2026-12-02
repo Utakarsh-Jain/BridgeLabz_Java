@@ -6,6 +6,7 @@ Write a Java program to check if a given string is a palindrome (a string that r
 same forward and backward).
 Name: Utakarsh Jain
 Date: 28/09/2026
+Approach: Build a reversed copy of the input by reading it from the last character to the first, then compare it with the original.
 
 */
 import java.util.*;
@@ -18,6 +19,7 @@ public class PalindromeCheck{
         obj.isPalindrome(str);
         sc.close();
     }
+    // Reverses the string and prints whether it matches the original.
     public void isPalindrome(String str) {
         String reversedStr = "";
         for (int i = str.length() - 1; i >= 0; i--) { //looping through the string from the last index to the first index

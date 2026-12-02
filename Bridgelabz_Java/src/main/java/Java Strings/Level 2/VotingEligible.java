@@ -12,6 +12,7 @@ Date: 26/09/2026
 */
 
 class StudentVotingEligible {
+    // Generates random 2-digit ages for the given number of students
     public static int[] generateAges(int numberOfStudents) {
         int ages[] = new int[numberOfStudents]; // Create a 1D array of size numberOfStudents
         for (int i = 0; i < numberOfStudents; i++) {
@@ -19,6 +20,7 @@ class StudentVotingEligible {
         }
         return ages;
     }
+    // Builds a 2D table pairing each age with whether that student can vote
     public static String[][] checkVotingEligibility(int ages[]) {
         String result[][] = new String[ages.length][2]; // Create a 2D String array of size ages.length rows and 2 columns
         for (int i = 0; i < ages.length; i++) {
@@ -32,6 +34,7 @@ class StudentVotingEligible {
         }
         return result;
     }
+    // Prints the age and voting eligibility table row by row
     public static void displayTable(String result[][]) {
         System.out.println("Student\tAge\tCan Vote"); // Print the header for the table
         for (int i = 0; i < result.length; i++) {

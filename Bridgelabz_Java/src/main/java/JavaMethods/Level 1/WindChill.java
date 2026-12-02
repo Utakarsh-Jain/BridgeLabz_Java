@@ -8,6 +8,7 @@ public double calculateWindChill(double temperature, double windSpeed)
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Read temperature and wind speed, then apply the wind-chill formula in calculateWindChill and print the result.
 
 */
 import java.util.Scanner;
@@ -18,6 +19,7 @@ class WindChill {
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
+        // Reads temperature and wind speed, then prints the computed wind chill.
         System.out.print("Enter temperature: ");
         double temperature = sc.nextDouble(); //taking the temperature from user
         System.out.print("Enter wind speed: ");

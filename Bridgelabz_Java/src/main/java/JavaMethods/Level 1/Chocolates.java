@@ -8,6 +8,7 @@ public static int[] findRemainderAndQuotient(int number, int divisor)
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Divide the chocolates by the children for each share and use the remainder for the leftovers.
 */
 
 import java.util.Scanner;

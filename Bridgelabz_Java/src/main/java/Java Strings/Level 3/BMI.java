@@ -14,6 +14,7 @@ Date : 26-09-2026
 
 import java.util.Scanner;
 class BMI {
+    // Computes BMI and weight status for each person
     public static String[][] calculateBMI(double weight[], double height[]) {
         String bmi[][] = new String[10][4]; //Create a Method to find the BMI and status of every person given the person's height and weight and return the 2D String array. Use the formula BMI = weight / (height * height). Note unit is kg/m^2. For this convert cm to meter
         for (int i = 0; i < 10; i++) {
@@ -35,6 +36,7 @@ class BMI {
         }
         return bmi;
     }
+    // Prints the BMI table
     public static void displayBMI(String bmi[][]) { //Create a method to display the 2D string array in a tabular format of Person's Height, Weight, BMI, and the Status
         System.out.println("Weight\tHeight\tBMI\tStatus");
         for (int i = 0; i < 10; i++) { //Create a method to display the 2D string array in a tabular format of Person's Height, Weight, BMI, and the Status

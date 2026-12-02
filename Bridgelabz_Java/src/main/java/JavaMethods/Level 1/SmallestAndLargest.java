@@ -8,9 +8,11 @@ public static int[] findSmallestAndLargest(int number1, int number2, int number3
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Compare the three numbers while tracking the smallest and largest, then return them as an array.
 */
 import java.util.Scanner;
 class SmallestAndLargest {
+    // Returns the smallest and largest of the three numbers as an int array.
     public int[] findSmallestAndLargest(int number1, int number2, int number3) {
         int smallest = number1;
         int largest = number1;
@@ -30,6 +32,7 @@ class SmallestAndLargest {
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        // Reads three numbers and prints the smallest and largest.
         System.out.print("Enter number 1:");
         int number1 = sc.nextInt();
         System.out.print("Enter number 2:");

@@ -18,6 +18,7 @@ Write a Method to display a matrix
 
 Name: <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Build random matrices, perform element-wise addition/subtraction, nested-loop multiplication, transposition, and use determinant/adjugate formulas for inverses.
 */
 
 class Matrix {
@@ -55,6 +56,7 @@ class Matrix {
         return result;
     }
 
+    // Multiplies matrices using the row-by-column dot product rule
     public static double[][] multiplyMatrices(double matrix1[][], double matrix2[][]) {
         int rows = matrix1.length;
         int columns = matrix2[0].length;
@@ -116,6 +118,7 @@ class Matrix {
         return inverse;
     }
 
+    // Computes the inverse as the adjugate matrix divided by the determinant
     public static double[][] findInverse3x3(double[][] matrix) {
         double determinant = findDeterminant3x3(matrix);
 
@@ -164,6 +167,7 @@ class Matrix {
         return inverse;
     }
 
+    // Prints the matrix row by row, or a message when the inverse does not exist
     public static void displayMatrix(double[][] matrix) {
         if (matrix.length == 0) {
             System.out.println("Inverse does not exist.");

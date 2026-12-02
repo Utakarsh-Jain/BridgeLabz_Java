@@ -5,6 +5,7 @@ Hint => Get integer input from the user. Write a Method to find the sum of n nat
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Add the integers from 1 up to n in a loop to compute the sum.
 */
 import java.util.Scanner;
 class NaturalNumbers {

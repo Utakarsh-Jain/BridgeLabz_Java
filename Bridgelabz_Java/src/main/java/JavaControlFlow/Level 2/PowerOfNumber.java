@@ -9,10 +9,12 @@ Run a for loop from i = 1 to i <= power.
 In each iteration of the loop, multiply the result with the number and assign the value to the result.
 Finally, print the result
 
-* Author : <Utakarsh Jain>
+Approach: Read a base and exponent, then multiply the result by the base once per exponent.
+ * Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 class PowerOfNumber {
+    // Reads a number and power, then prints the number raised to that power.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter number: ");
@@ -20,6 +22,7 @@ class PowerOfNumber {
         System.out.print("Enter power: ");
         int power = sc.nextInt();
         long result = 1;
+        // Multiply result by the base once for each unit of the exponent.
         for (int i = 1; i <= power; i++) {
             result = result * number;
         }

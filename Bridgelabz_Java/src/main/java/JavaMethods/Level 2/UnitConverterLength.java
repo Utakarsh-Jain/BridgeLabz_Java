@@ -9,6 +9,7 @@ Method to convert inches to meters and return the value. Use following code to c
 Method to convert inches to centimeters and return the value. Use the following code  double inches2cm = 2.54;
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Multiply each input by the matching length conversion factor inside its own static method.
 */
 
 import java.util.Scanner;
@@ -35,6 +36,7 @@ class UnitConverterLength {
     }
     public static void main(String args[]) { 
         Scanner sc = new Scanner(System.in); 
+        // Reads values and prints every length conversion.
         System.out.print("Enter value in yards: ");
         double yards = sc.nextDouble();
         System.out.print("Enter value in feet: ");

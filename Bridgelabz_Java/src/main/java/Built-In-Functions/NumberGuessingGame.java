@@ -3,6 +3,7 @@
 1. Number Guessing Game: 
 ○ Write a Java program where the user thinks of a number between 1 and 100, and the computer tries to guess the number by generating random guesses. 
 ○ The user provides feedback by indicating whether the guess is high, low, or correct. The program should be modular, with different functions for generating guesses, receiving user feedback, and determining the next guess. 
+Approach: Generate random guesses within a range, read the user's feedback, and narrow the lower or upper bound after each high or low response.
 
 
 
@@ -10,10 +11,13 @@
 import java.util.Scanner;
 import java.util.Random;
 public class NumberGuessingGame {
+    // Generates a random guess within the current inclusive range.
     static int generateGuess(int low, int high) {
         Random random = new Random(); //Generating a random number between low and high
+        // Add one to the range width so that 'high' itself can be chosen, then shift by 'low'.
         return random.nextInt(high - low + 1) + low; 
     }
+    // Reads the user's feedback and returns it normalized to lowercase.
     static String getFeedback(Scanner sc) {
         System.out.print("Enter feedback (high/low/correct): ");
         return sc.nextLine().toLowerCase(); //Converting the feedback to lowercase

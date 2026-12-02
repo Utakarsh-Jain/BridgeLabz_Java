@@ -41,7 +41,7 @@ public class LargestSecondLargest {
             if (digits[i] > largest) {
                 secondLargest = largest;
                 largest = digits[i];
-            } else if (digits[i] > secondLargest && digits[i] != largest) {
+            } else if (digits[i] > secondLargest && digits[i] != largest) { // Track the runner-up, ignoring duplicates of the largest
                 secondLargest = digits[i];
             }
         }

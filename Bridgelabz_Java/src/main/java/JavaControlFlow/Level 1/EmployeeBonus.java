@@ -11,6 +11,7 @@ Print the bonus amount.
 * Date : 21-09-2026
 */  
 class EmployeeBonus {
+    // Calculates a 5% bonus for employees with more than 5 years of service.
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter salary:");
@@ -19,6 +20,7 @@ class EmployeeBonus {
         int yearsOfService = sc.nextInt();
         double bonus = 0.0;
         double bonusPercent = 5.0;
+        // Bonus applies only when service exceeds 5 years.
         if (yearsOfService > 5) {
             bonus = (salary * bonusPercent) / 100;
         }

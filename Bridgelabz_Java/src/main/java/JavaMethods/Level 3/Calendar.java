@@ -15,6 +15,7 @@ The first for loop up to the first day to get the proper indentation. As in the 
 The Second for loop Displays the days of the month starting from 1 to the number of days. Add proper indentation for single-digit days using %3d to display the integer right-justified in a field of width 3. Please note to move to the next line after Sat
 Name: <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Resolve the month name and day count (with leap-year handling), find the starting weekday via the Gregorian algorithm, then print the grid with two loops.
 */
 import java.util.*;
 class Calendar {

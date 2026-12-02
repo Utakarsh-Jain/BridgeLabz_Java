@@ -8,6 +8,7 @@ Write a method to compare two strings using the charAt() method and return a boo
 In the main() use the String built-in method toUpperCase() to get the Uppercase Text and compare the two strings using the user-defined method. And finally display the result
 Name : Utakarsh Jain
 Date : 25-09-2026
+Approach: Lowercase each uppercase letter by adding 32 to its ASCII value, then compare with the built-in toLowerCase() output.
 
 */
 
@@ -39,6 +40,7 @@ class LowerCaseConversion {
         return true;
     }
 
+    // Reads text and compares the manual and built-in lowercase conversions.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");

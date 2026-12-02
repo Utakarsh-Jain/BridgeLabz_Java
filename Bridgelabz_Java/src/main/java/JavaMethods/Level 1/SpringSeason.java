@@ -5,6 +5,7 @@ Hint => Spring Season is from March 20 to June 20. Write a Method to check for S
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Check the month and day against the March 20 to June 20 window and print whether it is spring.
 */
 
 import java.util.Scanner;

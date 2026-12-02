@@ -9,11 +9,13 @@ Author : <Utakarsh Jain>
 * Date : 21-09-2026
 */
 public class SumUntilZeroOrNegative {
+    // Sums positive numbers until the user enters zero or a negative value.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         double total = 0.0;
         while (true) {
             double number = sc.nextDouble();
+            // Stop the loop at the first non-positive input.
             if (number <= 0) {
                 break;
             }

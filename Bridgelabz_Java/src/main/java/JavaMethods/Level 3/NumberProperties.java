@@ -8,6 +8,7 @@ Method to Check if a number is a harshad number using a digits array. A number i
 Method to find the frequency of each digit in the number. Create a 2D array to store the frequency with digit in the first column and frequency in the second column.
 Author : <Utakarsh Jain>
 * Date : 24-09-2026
+* Approach: Count and extract the digits into an array, then use that array to compute digit sum, square sum, Harshad check and per-digit frequency.
 */
 import java.util.Arrays;
 import java.util.Scanner;

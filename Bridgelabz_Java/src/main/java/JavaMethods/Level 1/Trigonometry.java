@@ -1,5 +1,11 @@
+/*
+Trigonometric Functions - Math methods
+Reads an angle in degrees and returns its sine, cosine and tangent.
+Approach: Convert degrees to radians with Math.toRadians, then use Math.sin, Math.cos and Math.tan.
+*/
 import java.util.Scanner;
 class Trigonometry {
+    // Returns the sine, cosine and tangent of the given angle in a double array.
     public double[] calculateTrigonometricFunctions(double angle) {
         double radians = Math.toRadians(angle); //converting the angle from degrees to radians
         double sine = Math.sin(radians); //calculating the sine of the angle
@@ -9,6 +15,7 @@ class Trigonometry {
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
+        // Reads the angle and prints the three trigonometric values.
         System.out.print("Enter angle in degrees: "); //taking the angle from user
         double angle = sc.nextDouble();
         Trigonometry obj = new Trigonometry();

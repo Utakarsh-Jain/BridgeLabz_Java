@@ -6,6 +6,7 @@ Factorial Using Recursion:
 
 Name : Utakarsh Jain
 Date : 28/09/2026
+Approach: Read a number and use a recursive function that multiplies it by the factorial of the next smaller number until the base case is reached.
 
 */
 
@@ -20,6 +21,7 @@ public class Factorial {
         System.out.println("Factorial of " + num + " is: " + factorial);
         sc.close();
     }
+    // Recursively computes and returns the factorial of the given number.
     public int calculateFactorial(int num) {
         if (num == 1) { //Base case
             return 1;

@@ -8,11 +8,13 @@ Write a method to compare two strings using the charAt() method and return a boo
 Use the String built-in method substring() to get the substring and compare the two strings. And finally display the result
 Name: <Utakarsh Jain>
 * Date : 25-09-2026
+Approach: Build the substring manually with charAt(), then compare it to the built-in substring() result.
 
 */
 
 import java.util.Scanner;
 class SubstringComparison {
+    // Builds a substring from startIndex (inclusive) to endIndex (exclusive) using charAt().
     public static String createSubstring(String text, int startIndex, int endIndex) {
         String substring = "";
         for (int i = startIndex; i < endIndex; i++) { 
@@ -20,6 +22,7 @@ class SubstringComparison {
         } 
         return substring;
     }
+    // Compares two strings character by character and returns true when identical.
     public static boolean compareStrings(String firstText, String secondText) {
         if (firstText.length() != secondText.length()) {  //Checking if the lengths of the strings are equal 
             return false;
@@ -31,6 +34,7 @@ class SubstringComparison {
         }
         return true;
     }
+    // Reads text and indices, then compares the manual and built-in substrings.
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text:");

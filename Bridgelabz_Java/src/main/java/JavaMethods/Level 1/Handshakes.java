@@ -8,6 +8,7 @@ Write a method to use the combination formulae to calculate the number of handsh
 
 Author : <Utakarsh Jain>
 * Date : 23-09-2026
+Approach: Apply the combination formula n * (n - 1) / 2 to count the maximum possible handshakes.
 */
 import java.util.Scanner;
 class Handshakes {
