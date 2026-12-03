@@ -1,78 +1,168 @@
 /*
+ * Problem: Employee Management System - Assisted Problems
+ * Industry: Human Resources / Corporate
+ * Concepts: Constructors, Inheritance, Method Overriding
+ * Scenario: Create an Employee class as parent and derive Manager, Developer, and Tester classes.
+ * Each employee type has different salary calculation and bonus rules.
+ *
+ * All inputs are taken from the user via Scanner.
+ */
 
-Employee Management System
-Description: Create an Employee hierarchy for different employee types such as Manager, Developer, and Intern.
-Tasks:
-Define a base class Employee with attributes like name, id, and salary, and a method displayDetails().
-Define subclasses Manager, Developer, and Intern with unique attributes for each, like teamSize for Manager and programmingLanguage for Developer.
-Goal: Practice inheritance by creating subclasses with specific attributes and overriding superclass methods.
-Approach: Define Employee as the superclass and extend it into Manager, Developer, and Intern, overriding displayDetails() to include role-specific fields.
-Name: Utakarsh Jain
-Date: 2/10/26
-*/
+package main.java.java.inheritance.AssistedProblems;
 
-package main.java.JavaInheritance.AssistedProblems;
-class Employee{ //Base class Employee
-    String name;
-    int id;
-    double salary;
-    Employee(String name , int id , double salary){ //Parameterized constructor for Employee
-        this.name = name;
-        this.id = id;
-        this.salary = salary;
+import java.util.Scanner;
+
+// Parent class - Employee
+class EmployeeManagementSystem {
+    protected String employeeId;
+    protected String employeeName;
+    protected String department;
+    protected double monthlySalary;
+
+    public EmployeeManagementSystem(String employeeId, String employeeName, String department, double monthlySalary) {
+        this.employeeId = employeeId;
+        this.employeeName = employeeName;
+        this.department = department;
+        this.monthlySalary = monthlySalary;
     }
-    void displayDetails(){ //Method to display Employee details
-        System.out.println("Name: " + name);
-        System.out.println("ID: " + id);
-        System.out.println("Salary: " + salary);
+
+    public double calculateMonthlySalary() {
+        return monthlySalary;
     }
-}
-class Manager extends Employee { //Child class Manager
-    int teamSize;
-    Manager(String name , int id , double salary , int teamSize){ //Parameterized constructor for Manager
-        super(name, id, salary); //call to the parent class
-        this.teamSize = teamSize;
+
+    public double calculateBonus() {
+        return monthlySalary * 0.10;
     }
-    @Override //Method overriding
-    void displayDetails(){ //Method to display Manager details
-        super.displayDetails();
-        System.out.println("Team Size: " + teamSize);
-    }
-}
-class Developer extends Employee { //Child class Developer
-    String programmingLanguage;
-    Developer(String name , int id , double salary , String programmingLanguage){ //Parameterized constructor for Developer
-        super(name, id, salary); //call to the parent class
-        this.programmingLanguage = programmingLanguage;
-    }
-    @Override //Method overriding
-    void displayDetails(){ //Method to display Developer details
-        super.displayDetails();
-        System.out.println("Programming Language: " + programmingLanguage);
-    }
-}
-class Intern extends Employee { //Child class Intern
-    String internshipDuration;
-    Intern(String name , int id , double salary , String internshipDuration){ //Parameterized constructor for Intern
-        super(name, id, salary); //call to the parent class
-        this.internshipDuration = internshipDuration;
-    }
-    @Override //Method overriding
-    void displayDetails(){ //Method to display Intern details
-        super.displayDetails();
-        System.out.println("Internship Duration: " + internshipDuration);
+
+    public void displayEmployeeDetails() {
+        System.out.println("Employee ID: " + employeeId);
+        System.out.println("Name: " + employeeName);
+        System.out.println("Department: " + department);
+        System.out.println("Monthly Salary: $" + monthlySalary);
+        System.out.println("Bonus: $" + calculateBonus());
+        System.out.println("Total Compensation: $" + (monthlySalary + calculateBonus()));
     }
 }
 
-public class EmployeeManagementSystem { //Main class
-    public static void main(String[] args) { //Main method
-        Manager manager = new Manager("John", 101, 100000, 10);
-        Developer developer = new Developer("Doe", 102, 50000, "Java");
-        Intern intern = new Intern("Smith", 103, 25000, "6 months");
-        manager.displayDetails();
-        System.out.println();
-        developer.displayDetails();
-        System.out.println();
-        intern.displayDetails();
+// Child class - Manager extends EmployeeManagementSystem
+class Manager extends EmployeeManagementSystem {
+    private double performanceBonus;
+
+    public Manager(String employeeId, String employeeName, String department, double monthlySalary, double performanceBonus) {
+        super(employeeId, employeeName, department, monthlySalary);
+        this.performanceBonus = performanceBonus;
+    }
+
+    @Override
+    public double calculateBonus() {
+        return monthlySalary * 0.20 + performanceBonus;
+    }
+
+    @Override
+    public void displayEmployeeDetails() {
+        super.displayEmployeeDetails();
+        System.out.println("Performance Bonus: $" + performanceBonus);
+        System.out.println("Total Compensation: $" + (monthlySalary + calculateBonus()));
+    }
+}
+
+// Child class - Developer extends EmployeeManagementSystem
+class Developer extends EmployeeManagementSystem {
+    private int linesOfCodePerMonth;
+
+    public Developer(String employeeId, String employeeName, String department, double monthlySalary, int linesOfCodePerMonth) {
+        super(employeeId, employeeName, department, monthlySalary);
+        this.linesOfCodePerMonth = linesOfCodePerMonth;
+    }
+
+    @Override
+    public double calculateBonus() {
+        return monthlySalary * 0.15;
+    }
+
+    @Override
+    public void displayEmployeeDetails() {
+        super.displayEmployeeDetails();
+        System.out.println("Lines of Code Per Month: " + linesOfCodePerMonth);
+    }
+}
+
+// Child class - Tester extends EmployeeManagementSystem
+class Tester extends EmployeeManagementSystem {
+    private int bugsFound;
+
+    public Tester(String employeeId, String employeeName, String department, double monthlySalary, int bugsFound) {
+        super(employeeId, employeeName, department, monthlySalary);
+        this.bugsFound = bugsFound;
+    }
+
+    @Override
+    public double calculateBonus() {
+        return monthlySalary * 0.12 + (bugsFound * 50);
+    }
+
+    @Override
+    public void displayEmployeeDetails() {
+        super.displayEmployeeDetails();
+        System.out.println("Bugs Found: " + bugsFound);
+    }
+}
+
+public class EmployeeManagementSystem {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter number of employees to add: ");
+        int n = scanner.nextInt();
+        scanner.nextLine(); // Consume newline
+
+        EmployeeManagementSystem[] employees = new EmployeeManagementSystem[n];
+
+        for (int i = 0; i < n; i++) {
+            System.out.println("\nEnter details for Employee " + (i + 1) + ":");
+            System.out.print("Employee ID: ");
+            String employeeId = scanner.nextLine();
+            System.out.print("Employee Name: ");
+            String employeeName = scanner.nextLine();
+            System.out.print("Department: ");
+            String department = scanner.nextLine();
+            System.out.print("Monthly Salary: ");
+            double monthlySalary = scanner.nextDouble();
+            System.out.print("Employee Type (1=Manager, 2=Developer, 3=Tester): ");
+            int type = scanner.nextInt();
+            scanner.nextLine(); // Consume newline
+
+            if (type == 1) {
+                System.out.print("Performance Bonus: ");
+                double performanceBonus = scanner.nextDouble();
+                scanner.nextLine();
+                employees[i] = new Manager(employeeId, employeeName, department, monthlySalary, performanceBonus);
+            } else if (type == 2) {
+                System.out.print("Lines of Code Per Month: ");
+                int linesOfCodePerMonth = scanner.nextInt();
+                scanner.nextLine();
+                employees[i] = new Developer(employeeId, employeeName, department, monthlySalary, linesOfCodePerMonth);
+            } else if (type == 3) {
+                System.out.print("Bugs Found: ");
+                int bugsFound = scanner.nextInt();
+                scanner.nextLine();
+                employees[i] = new Tester(employeeId, employeeName, department, monthlySalary, bugsFound);
+            } else {
+                System.out.println("Invalid type, creating generic employee.");
+                employees[i] = new EmployeeManagementSystem(employeeId, employeeName, department, monthlySalary);
+            }
+        }
+
+        System.out.println("\n========== EMPLOYEE MANAGEMENT SYSTEM REPORT ==========");
+        double totalCompensation = 0;
+        for (int i = 0; i < n; i++) {
+            System.out.println("\nEmployee " + (i + 1) + ":");
+            employees[i].displayEmployeeDetails();
+            totalCompensation += employees[i].calculateMonthlySalary() + employees[i].calculateBonus();
+        }
+
+        System.out.println("\nTotal Compensation for All Employees: $" + totalCompensation);
+
+        scanner.close();
     }
 }
