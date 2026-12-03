@@ -1,53 +1,54 @@
 /*
-Problem Statement 1: "Simple Threaded Counter
-Background:
-You are tasked with creating a simple threaded counter program that counts from 1 to a
-specified limit concurrently using multiple threads.
-Requirements:
-User Input: Prompt the user to input an integer representing the counting limit.
-Threaded Counting: Create a Java program that uses multiple threads to count from 1 to the
-specified limit. Each thread should be responsible for counting a portion of the range.
-Thread Coordination: Implement a mechanism to ensure that the threads execute in a
-synchronized manner to maintain the correct counting order.
-Output: Print the count of each thread to the console, and ensure that the overall count from 1
-to the specified limit is accurate.
-Error Handling: Implement basic error handling to handle invalid user inputs or unexpected
-issues during execution.
-Deliverables: Provide a well-documented Java implementation of the threaded counter
-program. Include a brief explanation of the program's functionality and any challenges faced
-during implementation.
-Name: Utakarsh Jain
-Date: 24/10/2026
-
+ * Simple Threaded Counter (Ordered Round-Robin Printing)
+ * Problem Statement:
+ * Create a multithreaded program that counts sequentially from 1 to a user-specified
+ * limit using multiple threads in synchronized round-robin order.
+ *
+ * Approach:
+ * 1. Read the counting limit from the user with Scanner and validate it (> 0).
+ * 2. Share a synchronized Counter object across 3 threads (IDs 0, 1, 2).
+ * 3. Each thread checks whether ((count - 1) % totalThreads == threadId):
+ *    - If it is its turn, it prints count, increments count, and calls notifyAll().
+ *    - Otherwise, it calls wait() until its turn arrives.
+ * 4. Call notifyAll() after the loop so no waiting thread remains blocked at the end.
+ *
+ * Name: Utakarsh Jain
+ * Date: 24/10/2026
  */
+
 import java.util.Scanner;
+
 class Counter {
     private int count = 1;
     private final int limit;
     private final int totalThreads;
-    public Counter(int limit, int totalThreads) { //Parameterized Constructor
+
+    public Counter(int limit, int totalThreads) {
         this.limit = limit;
         this.totalThreads = totalThreads;
     }
+
+    // Coordinates threads so count is printed strictly in ascending order
     public synchronized void printCount(int threadId) {
         while (count <= limit) {
-            // Assign numbers to threads in round-robin order
+            // Check if current count belongs to this thread in round-robin turn
             if ((count - 1) % totalThreads == threadId) {
                 System.out.println("Thread " + (threadId + 1) + ": " + count);
                 count++;
-                notifyAll();
+                notifyAll(); // wake other threads to check the new count
             } else {
                 try {
-                    wait();
-                } catch (InterruptedException e) { //catching the exception
-                    Thread.currentThread().interrupt(); //interrupting the current thread
+                    wait(); // wait until another thread advances count
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
                     return;
                 }
             }
         }
-        notifyAll(); //notifying all the threads
+        notifyAll(); // ensure any remaining waiting threads exit cleanly
     }
 }
+
 public class SimpleThreadedCounter {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -58,16 +59,19 @@ public class SimpleThreadedCounter {
                 System.out.println("Limit must be a positive integer.");
                 return;
             }
+
             int totalThreads = 3;
             Counter counter = new Counter(limit, totalThreads);
             Thread[] threads = new Thread[totalThreads];
+
+            // Create and start 3 worker threads
             for (int i = 0; i < totalThreads; i++) {
                 final int threadId = i;
-                threads[i] = new Thread(
-                        () -> counter.printCount(threadId)
-                );
+                threads[i] = new Thread(() -> counter.printCount(threadId));
                 threads[i].start();
             }
+
+            // Wait for all threads to finish counting
             for (Thread thread : threads) {
                 thread.join();
             }
@@ -78,7 +82,7 @@ public class SimpleThreadedCounter {
             Thread.currentThread().interrupt();
             System.out.println("Main thread was interrupted.");
         } finally {
-            sc.close();
+            sc.close(); // release scanner resource
         }
     }
 }

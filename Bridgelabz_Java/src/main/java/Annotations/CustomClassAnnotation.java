@@ -1,18 +1,26 @@
-package Java_AnnotationsAndThirdPartyLibrary;
+package main.java.Annotations;
+
+/*
+ * Custom Class-Level Annotation Demo
+ * Problem Statement:
+ * Create a custom annotation targeting classes and read its metadata at runtime
+ * using Java Reflection.
+ *
+ * Approach:
+ * 1. Define @ClassInfo with @Retention(RetentionPolicy.RUNTIME) and @Target(ElementType.TYPE).
+ * 2. Apply @ClassInfo to AnnotatedClass with author, version, and description.
+ * 3. Use Class.isAnnotationPresent() and Class.getAnnotation() to inspect metadata.
+ *
+ * Name: Utakarsh Jain
+ * Date: 09/10/2026
+ */
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
-/*
-
-Custom Class-Level Annotation Demo
-Problem Statement: Create a custom annotation targeting classes and process it using reflection.
-Approach: Define @ClassInfo annotation and read it via reflection.
-
-*/
-
+// Retained at runtime and applicable to classes, interfaces, or enums
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.TYPE)
 @interface ClassInfo {
@@ -21,6 +29,7 @@ Approach: Define @ClassInfo annotation and read it via reflection.
     String description();
 }
 
+// Class decorated with custom class-level metadata
 @ClassInfo(
         author = "Utakarsh Jain",
         version = "2.0",
@@ -35,7 +44,9 @@ class AnnotatedClass {
 public class CustomClassAnnotation {
 
     public static void main(String[] args) {
-        Class<?> clazz = AnnotatedClass.class;
+        Class<?> clazz = AnnotatedClass.class; // obtain Class object for reflection
+
+        // Check if @ClassInfo is present on AnnotatedClass at runtime
         if (clazz.isAnnotationPresent(ClassInfo.class)) {
             ClassInfo info = clazz.getAnnotation(ClassInfo.class);
             System.out.println("Author: " + info.author());
