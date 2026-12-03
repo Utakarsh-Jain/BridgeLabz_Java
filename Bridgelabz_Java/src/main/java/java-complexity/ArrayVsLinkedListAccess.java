@@ -5,7 +5,6 @@ Objective: Compare the time complexity of accessing an element by index in Array
 
 */
 
-package main.java.java-complexity;
 
 import java.util.ArrayList;
 import java.util.LinkedList;

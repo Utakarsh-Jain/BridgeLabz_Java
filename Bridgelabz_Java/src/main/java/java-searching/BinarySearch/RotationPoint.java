@@ -15,8 +15,6 @@ Date : 9/10/2026
 
 
 */
-
-package main.java.java-searching.BinarySearch;
 public class RotationPoint {
 
     // Function to find the index of the smallest element

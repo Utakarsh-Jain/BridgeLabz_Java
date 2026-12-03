@@ -12,7 +12,6 @@ Name : Utakarsh Jain
 Date : 09/10/2026
 */
 
-package main.java.java-searching.FileReader;
 
 import java.io.BufferedReader;
 import java.io.FileReader;

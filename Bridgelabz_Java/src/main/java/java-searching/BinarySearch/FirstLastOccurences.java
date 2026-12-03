@@ -15,8 +15,6 @@ Date : 9/10/2026
 
 
 */
-
-package main.java.java-searching.BinarySearch;
 public class FirstLastOccurences {
     // Function to find the first occurrence of a target element
     public static int findFirstOccurrence(int[] arr, int target) {

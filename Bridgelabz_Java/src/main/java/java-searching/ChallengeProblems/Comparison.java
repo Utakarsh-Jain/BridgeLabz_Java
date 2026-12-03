@@ -21,8 +21,6 @@ Date : 09/10/2026
 
 */
 
-package main.java.java-searching.ChallengeProblems;
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;

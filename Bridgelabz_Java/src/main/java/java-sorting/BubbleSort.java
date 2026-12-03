@@ -11,8 +11,6 @@ Repeat the process until no swaps are required.
 
 */
 
-package main.java.java-sorting;
-
 public class BubbleSort {
 
     // Sort student marks using Bubble Sort

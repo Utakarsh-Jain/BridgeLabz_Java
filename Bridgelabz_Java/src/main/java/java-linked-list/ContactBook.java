@@ -5,8 +5,6 @@ Problem Statement: Implement a contact book using a singly linked list where eac
 
 */
 
-package main.java.java-linked-list;
-
 public class ContactBook {
 
     static class ContactNode {

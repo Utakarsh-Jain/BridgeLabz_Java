@@ -19,7 +19,6 @@ Name : Utakarsh Jain
 Date : 9/10/2026
 
 */
-package main.java.java-searching.BinarySearch;
 
 public class TwoDSortedMatrix {
     // Function to search for a target value in a 2D sorted matrix

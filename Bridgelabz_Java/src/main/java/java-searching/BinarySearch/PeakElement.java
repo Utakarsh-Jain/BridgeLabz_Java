@@ -17,8 +17,6 @@ Date : 9/10/2026
 
 */
 
-package main.java.java-searching.BinarySearch;
-
 public class PeakElement {
     // Function to find the peak element in an array
     public static int findPeakElement(int[] arr) {
