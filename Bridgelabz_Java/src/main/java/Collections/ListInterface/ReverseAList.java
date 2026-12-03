@@ -1,11 +1,11 @@
-/*
-Reverse a List
-Write a program to reverse the elements of a given List without using built-in reverse methods.
-Implement it for both ArrayList and LinkedList.
 
-Name : Utakarsh Jain
-Date: 13/10/2026
-*/
+/*
+ * Reverse a List
+ * Write a program to reverse the elements of a given List without using built-in reverse methods.
+ * Implement it for both ArrayList and LinkedList.
+ *
+ * Concepts: ArrayList, LinkedList, List
+ */
 
 package main.java.Collections.ListInterface;
 
@@ -15,23 +15,35 @@ import java.util.List;
 
 public class ReverseAList {
 
+    /**
+     * Method to reverse a list using two-pointer technique.
+     * Swaps elements from both ends moving toward the center.
+     *
+     * @param list - List of integers to reverse in-place
+     */
     // Reverse the list using two pointers
     static void reverseList(List<Integer> list) {
+        // Initialize left pointer at start and right pointer at end of list
         int left = 0;
         int right = list.size() - 1;
 
-        while (left < right) { // swap the elements at left and right pointers
-            int temp = list.get(left); // store the element at left pointer
-            list.set(left, list.get(right)); // set the element at left pointer to the element at right pointer
-            list.set(right, temp); // set the element at right pointer to the stored element
+        // Continue swapping until pointers meet or cross
+        while (left < right) {
+            // Store left element in temporary variable
+            int temp = list.get(left);
+            // Move right element to left position
+            list.set(left, list.get(right));
+            // Move stored left element to right position
+            list.set(right, temp);
 
-            left++; // increment left pointer
-            right--; // decrement right pointer
+            // Move pointers toward center
+            left++;   // Increment left pointer
+            right--;  // Decrement right pointer
         }
     }
 
+    // Main method: demonstrates reversing both ArrayList and LinkedList
     public static void main(String[] args) {
-
         // Using ArrayList
         List<Integer> arrayList = new ArrayList<>();
         arrayList.add(1);
@@ -41,7 +53,7 @@ public class ReverseAList {
         arrayList.add(5);
 
         System.out.println("Original ArrayList: " + arrayList);
-        reverseList(arrayList);
+        reverseList(arrayList); // Reverse the ArrayList
         System.out.println("Reversed ArrayList: " + arrayList);
 
         // Using LinkedList
@@ -53,7 +65,7 @@ public class ReverseAList {
         linkedList.add(5);
 
         System.out.println("Original LinkedList: " + linkedList);
-        reverseList(linkedList);
+        reverseList(linkedList); // Reverse the LinkedList
         System.out.println("Reversed LinkedList: " + linkedList);
     }
 }

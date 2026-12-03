@@ -1,55 +1,106 @@
+
 /*
-Design a Voting System
-Description: Design a system where:
-Votes are stored in a HashMap (Candidate -> Votes).
-TreeMap is used to display the results in sorted order.
-LinkedHashMap is used to maintain the order of votes.
-Name: Utakarsh Jain
-Date: 15/10/2026
-*/
+ * Design a Voting System
+ * Description:
+ * Votes are stored in a HashMap (Candidate -> Votes).
+ * TreeMap is used to display results in sorted order.
+ * LinkedHashMap is used to maintain the order of votes.
+ * Input is taken from the user.
+ */
+
 package main.java.Collections.MapInterface;
+
 import java.util.*;
+import java.util.Scanner;
+
 class VotingSystem {
-    private HashMap<String, Integer> votes = new HashMap<>(); // hash map to store votes 
-    private TreeMap<String, Integer> sortedVotes = new TreeMap<>(); // tree map to store votes in sorted order 
-    private LinkedHashMap<String, Integer> insertionOrder = new LinkedHashMap<>(); // hash map to store votes in insertion order 
-    public void castVote(String candidate) { // cast vote method
-        votes.put(candidate, votes.getOrDefault(candidate, 0) + 1); // put vote in hash map
-        sortedVotes.put(candidate, sortedVotes.getOrDefault(candidate, 0) + 1); // put vote in tree map 
-        insertionOrder.put(candidate, insertionOrder.getOrDefault(candidate, 0) + 1); // put vote in insertion order 
+
+    // HashMap stores candidate names and their vote counts
+    private HashMap<String, Integer> votes = new HashMap<>();
+
+    // TreeMap stores candidates in alphabetical order
+    private TreeMap<String, Integer> sortedVotes = new TreeMap<>();
+
+    // LinkedHashMap maintains the order in which candidates first received votes
+    private LinkedHashMap<String, Integer> insertionOrder = new LinkedHashMap<>();
+
+    // Method to cast a vote for a candidate
+    public void castVote(String candidate) {
+
+        // Increase the candidate's vote count in HashMap
+        votes.put(candidate, votes.getOrDefault(candidate, 0) + 1);
+
+        // Update the candidate's vote count in TreeMap
+        sortedVotes.put(candidate, sortedVotes.getOrDefault(candidate, 0) + 1);
+
+        // Update the candidate's vote count in LinkedHashMap
+        insertionOrder.put(candidate, insertionOrder.getOrDefault(candidate, 0) + 1);
     }
 
-    public void displayVotesInInsertionOrder() { // display votes in insertion order 
+    // Display voting results in the order candidates first received votes
+    public void displayVotesInInsertionOrder() {
         System.out.println("Votes in Insertion Order:");
-        for (Map.Entry<String, Integer> entry : insertionOrder.entrySet()) { // iterate over the votes in insertion order 
-            System.out.println(entry.getKey() + ": " + entry.getValue()); // print the votes 
+
+        // Iterate through LinkedHashMap entries
+        for (Map.Entry<String, Integer> entry : insertionOrder.entrySet()) {
+            System.out.println(entry.getKey() + ": " + entry.getValue());
         }
     }
 
-    public void displayVotesSortedByName() { // display votes sorted by name 
+    // Display voting results in alphabetical order of candidate names
+    public void displayVotesSortedByName() {
         System.out.println("\nVotes Sorted by Name:");
-        for (Map.Entry<String, Integer> entry : sortedVotes.entrySet()) { // iterate over the votes sorted by name 
-            System.out.println(entry.getKey() + ": " + entry.getValue()); // print the votes 
+
+        // Iterate through TreeMap entries (automatically sorted by keys)
+        for (Map.Entry<String, Integer> entry : sortedVotes.entrySet()) {
+            System.out.println(entry.getKey() + ": " + entry.getValue());
         }
     }
 
-    public void displayVotesSortedByVotes() { // display votes sorted by votes 
+    // Display voting results sorted by vote count
+    public void displayVotesSortedByVotes() {
         System.out.println("\nVotes Sorted by Votes:");
-        sortedVotes.entrySet().stream() // get the votes in sorted order 
-                .sorted(Map.Entry.comparingByValue()) // sort the votes by value 
-                .forEach(entry -> System.out.println(entry.getKey() + ": " + entry.getValue())); // print the votes 
+
+        // Sort entries based on vote count in ascending order
+        sortedVotes.entrySet().stream()
+                .sorted(Map.Entry.comparingByValue())
+                .forEach(entry -> System.out.println(entry.getKey() + ": " + entry.getValue()));
     }
 
     public static void main(String[] args) {
+
+        // Create Scanner object for user input
+        Scanner scanner = new Scanner(System.in);
+
+        // Create VotingSystem object
         VotingSystem votingSystem = new VotingSystem();
-        votingSystem.castVote("Candidate A");
-        votingSystem.castVote("Candidate B");
-        votingSystem.castVote("Candidate C");
-        votingSystem.castVote("Candidate A");
-        votingSystem.castVote("Candidate B");
-        votingSystem.castVote("Candidate A");
+
+        // Ask the user to enter the total number of votes
+        System.out.print("Enter number of votes: ");
+        int n = scanner.nextInt();
+
+        // Consume the leftover newline character
+        scanner.nextLine();
+
+        // Accept candidate names for each vote
+        for (int i = 0; i < n; i++) {
+            System.out.print("Enter candidate name: ");
+            String candidate = scanner.nextLine();
+
+            // Cast the vote for the entered candidate
+            votingSystem.castVote(candidate);
+        }
+
+        // Display results in the order candidates first received votes
         votingSystem.displayVotesInInsertionOrder();
+
+        // Display results alphabetically by candidate name
         votingSystem.displayVotesSortedByName();
+
+        // Display results based on vote count
         votingSystem.displayVotesSortedByVotes();
+
+        // Close Scanner
+        scanner.close();
     }
 }

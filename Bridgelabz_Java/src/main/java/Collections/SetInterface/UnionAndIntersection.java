@@ -1,48 +1,80 @@
+
 /*
-
-Union and Intersection of Two Sets
-Given two sets, compute their union and intersection.
-Example:
-Set1: {1, 2, 3}, Set2: {3, 4, 5} → Union: {1, 2, 3, 4, 5}, Intersection: {3}.
-Name : Utakarsh Jain
-Date: 14/10/2026
-
-*/
+ * Union and Intersection of Two Sets
+ * Given two sets, compute their union and intersection.
+ * Input is taken from the user.
+ *
+ * Concepts: HashSet, Set, Scanner
+ */
 
 package main.java.Collections.SetInterface;
 
 import java.util.HashSet;
+import java.util.Scanner;
 import java.util.Set;
 
 public class UnionAndIntersection {
-    public static <E> Set<E> union(Set<E> set1, Set<E> set2) { // compute the union of two sets
-        Set<E> result = new HashSet<>(set1); // create a new set with the elements of the first set
-        result.addAll(set2); // add the elements of the second set to the result set
-        return result; // return the result set 
+    /**
+     * Method to compute union of two sets.
+     * Union = all elements from both sets (no duplicates).
+     *
+     * @param set1 - First set
+     * @param set2 - Second set
+     * @return Set containing union of both sets
+     */
+    public static <E> Set<E> union(Set<E> set1, Set<E> set2) {
+        Set<E> result = new HashSet<>(set1); // Start with all elements from set1
+        result.addAll(set2); // Add all elements from set2
+        return result;
     }
-    public static <E> Set<E> intersection(Set<E> set1, Set<E> set2) { // compute the intersection of two sets 
-        Set<E> result = new HashSet<>(set1); // create a new set with the elements of the first set
-        result.retainAll(set2); // keep only the elements that are present in both sets
-        return result; // return the result set
+
+    /**
+     * Method to compute intersection of two sets.
+     * Intersection = elements present in both sets.
+     *
+     * @param set1 - First set
+     * @param set2 - Second set
+     * @return Set containing intersection of both sets
+     */
+    public static <E> Set<E> intersection(Set<E> set1, Set<E> set2) {
+        Set<E> result = new HashSet<>(set1); // Start with all elements from set1
+        result.retainAll(set2); // Keep only elements that are also in set2
+        return result;
     }
+
+    // Main method: takes user input for two sets and displays union and intersection
     public static void main(String[] args) {
-        Set<Integer> set1 = new HashSet<>(); // create a new HashSet
-        set1.add(1); // add elements to the set
-        set1.add(2); // add elements to the set
-        set1.add(3); // add elements to the set
+        Scanner scanner = new Scanner(System.in);
 
-        Set<Integer> set2 = new HashSet<>(); // create a new HashSet
-        set2.add(3); // add elements to the set
-        set2.add(4); // add elements to the set
-        set2.add(5); // add elements to the set
+        System.out.print("Enter number of elements in Set 1: ");
+        int n1 = scanner.nextInt();
+        scanner.nextLine(); // Consume newline
 
-        System.out.println("Set1: " + set1); // print the first set 
-        System.out.println("Set2: " + set2); // print the second set 
+        Set<Integer> set1 = new HashSet<>();
+        for (int i = 0; i < n1; i++) {
+            System.out.print("Enter element " + (i + 1) + ": ");
+            set1.add(scanner.nextInt()); // Read integer and add to set1
+        }
 
-        Set<Integer> union = union(set1, set2); // compute the union of the two sets
-        System.out.println("Union: " + union); // print the union of the two sets
+        System.out.print("Enter number of elements in Set 2: ");
+        int n2 = scanner.nextInt();
+        scanner.nextLine(); // Consume newline
 
-        Set<Integer> intersection = intersection(set1, set2); // compute the intersection of the two sets
-        System.out.println("Intersection: " + intersection); // print the intersection of the two sets 
+        Set<Integer> set2 = new HashSet<>();
+        for (int i = 0; i < n2; i++) {
+            System.out.print("Enter element " + (i + 1) + ": ");
+            set2.add(scanner.nextInt()); // Read integer and add to set2
+        }
+
+        System.out.println("Set1: " + set1);
+        System.out.println("Set2: " + set2);
+
+        Set<Integer> union = union(set1, set2); // Compute union
+        System.out.println("Union: " + union);
+
+        Set<Integer> intersection = intersection(set1, set2); // Compute intersection
+        System.out.println("Intersection: " + intersection);
+
+        scanner.close(); // Release scanner resources
     }
 }
