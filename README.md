@@ -67,4 +67,4 @@
 | 02-12-2026 | Learned and practiced problems on Functions and Methods. Completed questions based on Topics 4 and 5. | None |
 | 03-12-2026 | Learned and practiced problems on Modules , Pip , Venv , Class , Object. Completed questions based on Topics 5, 6 and 7. | None |
 | 04-12-2026 | Learned and practiced problems on Oops | None |
-| 05-12-2026 | Completed assignment on python. | Faced difficulty solving hard level problems. |
+| 05-12-2026 | Completed assignment on python. | None |
