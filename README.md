@@ -68,3 +68,6 @@
 | 03-12-2026 | Learned and practiced problems on Modules , Pip , Venv , Class , Object. Completed questions based on Topics 5, 6 and 7. | None |
 | 04-12-2026 | Learned and practiced problems on Oops | None |
 | 05-12-2026 | Completed assignment on python. | None |
+| 07-12-2026 | Gave review on python. Started with fastapi | None |
+| 08-12-2026 | Continued Learning fastapi and practiced its implementation | None |
+| 09-12-2026 | None as I had end semester examination on this day | None |
